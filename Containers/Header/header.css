@@ -6,8 +6,7 @@ header {
   padding-inline: calc(var(--spacing) * 5);
   justify-content: space-between;
   display: flex;
-  /* border-bottom: 1px solid var(--border); */
-  /* background: var(--primary-light);x */
+  background: var(--primary-light);
   z-index: 999;
 
   @media (width >= 1024px) {
