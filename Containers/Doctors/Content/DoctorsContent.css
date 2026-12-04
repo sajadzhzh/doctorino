@@ -1,0 +1,160 @@
+
+.doctors-content {
+  width: 100%;
+  padding-bottom: 70px;
+}
+
+.doctors-content-container {
+  width: 92%;
+  max-width: 1380px;
+  margin-inline: auto;
+
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 25px;
+  align-items: start;
+}
+
+/* Sidebar */
+
+.doctors-sidebar {
+  min-width: 0;
+}
+
+/* Results */
+
+.doctors-results {
+  min-width: 0;
+}
+
+.doctors-results-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 22px;
+  padding: 18px 20px;
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.doctors-results-header h2 {
+  color: var(--foreground);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.doctors-results-header p {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.doctors-results-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.doctors-sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.doctors-sort select {
+  max-width: 150px;
+  padding: 9px 10px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  outline: none;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.doctors-results-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.doctors-mobile-filter {
+  display: none;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .doctors-content-container {
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .doctors-results-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .doctors-content-container {
+    grid-template-columns: 1fr;
+  }
+
+  .doctors-sidebar {
+    display: none;
+  }
+
+  .doctors-sidebar.show {
+    display: block;
+  }
+
+  .doctors-mobile-filter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 9px 12px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--surface);
+    color: var(--foreground);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+  }
+
+  .doctors-results-header {
+    padding: 15px;
+  }
+
+  .doctors-results-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .doctors-results-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .doctors-sort {
+    font-size: 11px;
+  }
+
+  .doctors-sort select {
+    max-width: 115px;
+    font-size: 11px;
+  }
+}
