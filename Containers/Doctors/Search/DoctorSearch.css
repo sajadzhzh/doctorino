@@ -1,0 +1,136 @@
+
+.doctor-search-section {
+  width: 100%;
+  padding-bottom: 40px;
+}
+
+.doctor-search-container {
+  width: 92%;
+  max-width: 1380px;
+  margin-inline: auto;
+}
+
+.doctor-search-form {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(16, 42, 86, 0.04);
+}
+
+.doctor-search-field {
+  min-width: 0;
+  min-height: 58px;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 10px 14px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.doctor-search-field-icon {
+  flex-shrink: 0;
+  color: var(--primary);
+  font-size: 21px;
+}
+
+.doctor-search-field label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+
+  flex: 1;
+  min-width: 0;
+  cursor: text;
+}
+
+.doctor-search-field label span {
+  color: var(--foreground);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.doctor-search-field input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+
+  border: none;
+  outline: none;
+  box-shadow: none;
+  background: transparent;
+
+  color: var(--foreground);
+  font-family: inherit;
+  font-size: 13px;
+  text-align: right;
+}
+
+.doctor-search-field input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.doctor-search-field input::placeholder {
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+.doctor-search-submit {
+  min-width: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.doctor-search-submit button {
+  width: 100%;
+  min-height: 58px;
+  white-space: nowrap;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .doctor-search-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .doctor-search-submit {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 520px) {
+  .doctor-search-section {
+    padding-bottom: 30px;
+  }
+
+  .doctor-search-form {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .doctor-search-field {
+    min-height: 60px;
+  }
+
+  .doctor-search-submit {
+    grid-column: auto;
+  }
+}
