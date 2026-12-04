@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/Containers/Header/Header";
+import Footer from "@/Containers/Footer/Footer";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -9,10 +10,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="fa" dir="rtl" className={`h-full antialiased`}>
+    <html lang="fa" dir="rtl" className={`h-full antialiased`} data-scroll-behaviour="smooth">
       <body className="min-h-full">
         <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );

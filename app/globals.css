@@ -31,6 +31,8 @@
 
 *{
   transition: 0.25s all;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
 }
 
 body {
