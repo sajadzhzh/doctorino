@@ -1,0 +1,157 @@
+
+.appointment-cta {
+  width: 100%;
+  padding-block: 35px;
+}
+
+.appointment-cta-container {
+  width: 92%;
+  max-width: 1380px;
+  margin-inline: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  padding: 38px 45px;
+
+  background: linear-gradient(
+    110deg,
+    #102a56,
+    #1677d2
+  );
+
+  border-radius: 24px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Content */
+
+.appointment-cta-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+
+.appointment-cta-icon {
+  width: 62px;
+  min-width: 62px;
+  height: 62px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 18px;
+}
+
+.appointment-cta-text h2 {
+  color: white;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.appointment-cta-text p {
+  margin-top: 10px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* Button */
+
+.appointment-cta-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  flex-shrink: 0;
+  padding: 14px 22px;
+
+  color: var(--primary);
+  background: white;
+  border-radius: 12px;
+
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+
+  transition: 0.25s ease;
+}
+
+.appointment-cta-button:hover {
+  background: var(--primary-light);
+  transform: translateY(-3px);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .appointment-cta-container {
+    padding: 30px;
+    gap: 20px;
+  }
+
+  .appointment-cta-text h2 {
+    font-size: 19px;
+  }
+
+  .appointment-cta-text p {
+    font-size: 13px;
+  }
+
+  .appointment-cta-button {
+    padding: 13px 16px;
+    font-size: 12px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+  .appointment-cta {
+    padding-block: 25px;
+  }
+
+  .appointment-cta-container {
+    width: 90%;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    padding: 28px 20px;
+    border-radius: 18px;
+    gap: 22px;
+  }
+
+  .appointment-cta-content {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .appointment-cta-icon {
+    width: 54px;
+    min-width: 54px;
+    height: 54px;
+  }
+
+  .appointment-cta-text h2 {
+    font-size: 19px;
+    line-height: 1.8;
+  }
+
+  .appointment-cta-text p {
+    font-size: 12px;
+  }
+
+  .appointment-cta-button {
+    width: 100%;
+    padding: 14px;
+  }
+}
