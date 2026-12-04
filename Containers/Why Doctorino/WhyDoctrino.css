@@ -1,0 +1,210 @@
+
+.why-doctrino {
+  width: 100%;
+  padding-block: 70px;
+  background: var(--background);
+}
+
+.why-doctrino-container {
+  width: 92%;
+  max-width: 1380px;
+  margin-inline: auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+/* Image */
+
+.why-doctrino-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.why-doctrino-image img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Content */
+
+.why-doctrino-content {
+  width: 100%;
+  min-width: 0;
+}
+
+.why-doctrino-heading {
+  margin-bottom: 30px;
+}
+
+.why-doctrino-heading > span {
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.why-doctrino-heading h2 {
+  margin-top: 8px;
+  color: var(--foreground);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.why-doctrino-heading p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* Feature Cards */
+
+.why-doctrino-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.why-feature-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  min-width: 0;
+  padding: 22px 18px;
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  transition: 0.3s ease;
+}
+
+.why-feature-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary);
+  box-shadow: 0 10px 25px rgba(16, 42, 86, 0.06);
+}
+
+.why-feature-icon {
+  width: 46px;
+  min-width: 46px;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--primary);
+  background: var(--primary-light);
+  border-radius: 12px;
+}
+
+.why-feature-info {
+  min-width: 0;
+}
+
+.why-feature-info h3 {
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.why-feature-info p {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .why-doctrino-container {
+    gap: 30px;
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+
+  .why-doctrino-grid {
+    gap: 12px;
+  }
+
+  .why-feature-card {
+    padding: 16px 12px;
+    gap: 10px;
+  }
+
+  .why-feature-icon {
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .why-doctrino {
+    padding-block: 45px;
+  }
+
+  .why-doctrino-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .why-doctrino-image {
+    order: 2;
+  }
+
+  .why-doctrino-image img {
+    max-width: 340px;
+  }
+
+  .why-doctrino-content {
+    order: 1;
+  }
+
+  .why-doctrino-heading h2 {
+    font-size: 23px;
+  }
+
+  .why-doctrino-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  .why-doctrino {
+    padding-block: 35px;
+  }
+
+  .why-doctrino-container {
+    width: 90%;
+  }
+
+  .why-doctrino-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .why-feature-card {
+    padding: 16px;
+  }
+
+  .why-doctrino-heading p {
+    font-size: 13px;
+  }
+
+  .why-feature-info h3 {
+    font-size: 14px;
+  }
+}

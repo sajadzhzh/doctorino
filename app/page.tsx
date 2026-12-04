@@ -1,6 +1,7 @@
 import Hero from "@/Containers/Hero/Hero";
 import Specialties from "@/Containers/Specialties/Specialities";
 import SuggestedDoctors from "@/Containers/Suggested Doctors/SuggestedDoctors";
+import WhyDoctrino from "@/Containers/Why Doctorino/WhyDoctrino";
 
 export default function Home() {
   return (
@@ -8,6 +9,7 @@ export default function Home() {
       <Hero />
       <Specialties />
       <SuggestedDoctors />
+      <WhyDoctrino />
     </div>
   );
 }
