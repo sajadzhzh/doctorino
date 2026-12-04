@@ -6,7 +6,10 @@ header {
   padding-inline: calc(var(--spacing) * 5);
   justify-content: space-between;
   display: flex;
-  background: var(--primary-light);
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+
   z-index: 999;
 
   @media (width >= 1024px) {
@@ -19,7 +22,14 @@ header {
   }
 }
 
-.header-item{
+header.scrolled {
+  background: #eaf3ffee;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.header-item {
   height: max-content;
   display: flex;
   flex-direction: column;
