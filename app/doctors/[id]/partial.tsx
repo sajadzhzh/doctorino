@@ -5,6 +5,7 @@ import ClinicInfo, {
 import ProfileHero, {
   DoctorProfileData,
 } from "@/Containers/Doctors/Profile/Hero/ProfileHero";
+import DoctorReviews, { DoctorReview } from "@/Containers/Doctors/Profile/Reviews/DoctorReviews";
 import DoctorServices, { DoctorService, serviceIcons } from "@/Containers/Doctors/Profile/Services/DoctorServices";
 
 export default function DoctorPageContent({ id }: { id: string }) {
@@ -90,12 +91,44 @@ export default function DoctorPageContent({ id }: { id: string }) {
     icon: serviceIcons.plus,
   },
 ];
+
+const reviews: DoctorReview[] = [
+  {
+    id: 1,
+    patientName: "علی رضایی",
+    date: "۱۴۰۵/۰۸/۱۵",
+    rating: 5,
+    comment:
+      "برخورد بسیار خوبی داشتند و تمام مراحل درمان را با حوصله توضیح دادند. از مراجعه به ایشان رضایت کامل دارم.",
+    helpfulCount: 12,
+  },
+  {
+    id: 2,
+    patientName: "مریم احمدی",
+    date: "۱۴۰۵/۰۸/۱۰",
+    rating: 4,
+    comment:
+      "پزشک باتجربه و خوش‌برخوردی هستند. زمان انتظار در مطب کمی طولانی بود اما کیفیت ویزیت رضایت‌بخش بود.",
+    helpfulCount: 8,
+  },
+  {
+    id: 3,
+    patientName: "محمد کریمی",
+    date: "۱۴۰۵/۰۷/۲۸",
+    rating: 5,
+    comment:
+      "تشخیص دقیق و توضیحات کاملی ارائه کردند. پیشنهاد می‌کنم.",
+    helpfulCount: 5,
+  },
+];
+
   return (
     <div>
       <ProfileHero doctor={doctor} />
       <ClinicInfo clinic={clinic} />
       <DoctorAbout about={about} />
       <DoctorServices services={services} />
+      <DoctorReviews  averageRating={4.5} reviews={reviews} totalReviews={128} />
     </div>
   );
 }
