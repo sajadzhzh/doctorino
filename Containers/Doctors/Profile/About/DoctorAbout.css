@@ -14,6 +14,7 @@
 .doctor-about-heading {
   margin-bottom: 18px;
   position: relative;
+  z-index: 0;
 }
 
 .doctor-about-heading > span {

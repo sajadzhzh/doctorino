@@ -5,6 +5,7 @@ import ClinicInfo, {
 import ProfileHero, {
   DoctorProfileData,
 } from "@/Containers/Doctors/Profile/Hero/ProfileHero";
+import DoctorServices, { DoctorService, serviceIcons } from "@/Containers/Doctors/Profile/Services/DoctorServices";
 
 export default function DoctorPageContent({ id }: { id: string }) {
   const doctor: DoctorProfileData = {
@@ -50,11 +51,51 @@ export default function DoctorPageContent({ id }: { id: string }) {
       "گواهینامه دوره مراقبت‌های قلبی",
     ],
   };
+
+  const services: DoctorService[] = [
+  {
+    id: 1,
+    title: "نوار قلب (ECG)",
+    description: "بررسی فعالیت الکتریکی قلب و تشخیص اختلالات ریتم.",
+    icon: serviceIcons.heart,
+  },
+  {
+    id: 2,
+    title: "اکوکاردیوگرافی",
+    description: "بررسی ساختار و عملکرد قلب با استفاده از امواج صوتی.",
+    icon: serviceIcons.monitor,
+  },
+  {
+    id: 3,
+    title: "تست ورزش",
+    description: "ارزیابی عملکرد قلب هنگام فعالیت بدنی.",
+    icon: serviceIcons.activity,
+  },
+  {
+    id: 4,
+    title: "بررسی فشار خون",
+    description: "اندازه‌گیری و ارزیابی وضعیت فشار خون بیمار.",
+    icon: serviceIcons.clipboard,
+  },
+  {
+    id: 5,
+    title: "ارزیابی بیماری‌های قلبی",
+    description: "بررسی و پیگیری مشکلات و بیماری‌های قلب و عروق.",
+    icon: serviceIcons.shield,
+  },
+  {
+    id: 6,
+    title: "مشاوره پیشگیری",
+    description: "ارائه راهکارهای تخصصی برای حفظ سلامت قلب.",
+    icon: serviceIcons.plus,
+  },
+];
   return (
     <div>
       <ProfileHero doctor={doctor} />
       <ClinicInfo clinic={clinic} />
       <DoctorAbout about={about} />
+      <DoctorServices services={services} />
     </div>
   );
 }
