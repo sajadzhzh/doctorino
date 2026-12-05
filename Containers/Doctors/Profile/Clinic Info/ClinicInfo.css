@@ -1,0 +1,189 @@
+.clinic-info-section {
+  width: 100%;
+  padding-block: 25px 40px;
+  background: var(--background);
+}
+
+.clinic-info-container {
+  width: 92%;
+  max-width: 1380px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 24px;
+  align-items: start;
+}
+
+.clinic-info-main {
+  min-width: 0;
+}
+
+.clinic-info-card {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+}
+
+.clinic-info-card h3 {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+  color: var(--foreground);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.clinic-details-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 18px;
+  margin: 22px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.clinic-details-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+
+.clinic-detail-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 18px;
+}
+
+.clinic-details-list li > div {
+  min-width: 0;
+}
+
+.clinic-details-list strong {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.clinic-details-list p,
+.clinic-details-list a {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 2;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.clinic-details-list a:hover {
+  color: var(--primary);
+}
+
+.clinic-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.clinic-map-link:hover {
+  color: var(--primary-dark);
+}
+
+.clinic-price-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 17px;
+  margin-top: 52px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+}
+
+.clinic-price-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 21px;
+}
+
+.clinic-price-label {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.clinic-price-value {
+  margin-top: 8px;
+  color: var(--foreground);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.clinic-price-value small {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.clinic-price-description {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 2;
+}
+
+@media (max-width: 900px) {
+  .clinic-info-container {
+    grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 16px;
+  }
+
+  .clinic-info-card {
+    padding: 19px;
+  }
+
+  .clinic-price-card {
+    padding: 19px;
+  }
+}
+
+@media (max-width: 680px) {
+  .clinic-info-container {
+    grid-template-columns: 1fr;
+  }
+
+  .clinic-price-card {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .clinic-details-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .clinic-section-heading h2 {
+    font-size: 18px;
+  }
+
+  .clinic-info-card {
+    padding: 17px;
+  }
+}

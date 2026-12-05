@@ -1,3 +1,4 @@
+import ClinicInfo, { ClinicData } from "@/Containers/Doctors/Profile/Clinic Info/ClinicInfo";
 import ProfileHero, {
   DoctorProfileData,
 } from "@/Containers/Doctors/Profile/Hero/ProfileHero";
@@ -14,9 +15,20 @@ export default function DoctorPageContent({ id }: { id: string }) {
     experience: 12,
     available: true,
   };
+
+  const clinic: ClinicData = {
+  name: "مطب دکتر علی محمدی",
+  address: "تهران، سعادت‌آباد، خیابان سرو غربی، پلاک ۱۲",
+  phone: "02122334455",
+  workingDays: "شنبه تا چهارشنبه",
+  workingHours: "۱۶:۰۰ تا ۲۰:۰۰",
+  visitPrice: 350000,
+  mapUrl: "https://maps.google.com",
+};
   return (
     <div>
       <ProfileHero doctor={doctor} />
+      <ClinicInfo clinic={clinic}/>
     </div>
   );
 }
