@@ -2,6 +2,7 @@ import DoctorAbout, { DoctorAboutData } from "@/Containers/Doctors/Profile/About
 import ClinicInfo, {
   ClinicData,
 } from "@/Containers/Doctors/Profile/Clinic Info/ClinicInfo";
+import DoctorFAQ, { DoctorFAQItem } from "@/Containers/Doctors/Profile/FAQ/DoctorFAQ";
 import ProfileHero, {
   DoctorProfileData,
 } from "@/Containers/Doctors/Profile/Hero/ProfileHero";
@@ -122,6 +123,40 @@ const reviews: DoctorReview[] = [
   },
 ];
 
+const faqs: DoctorFAQItem[] = [
+  {
+    id: 1,
+    question: "چطور می‌تونم از این پزشک نوبت بگیرم؟",
+    answer:
+      "از طریق دکمه دریافت نوبت، تاریخ و ساعت موردنظرت رو انتخاب کن و مراحل رزرو رو تکمیل کن.",
+  },
+  {
+    id: 2,
+    question: "آیا امکان لغو یا تغییر زمان نوبت وجود داره؟",
+    answer:
+      "بله، طبق قوانین نوبت‌دهی و شرایط مطب می‌تونی درخواست لغو یا تغییر زمان نوبت ثبت کنی.",
+  },
+  {
+    id: 3,
+    question: "برای مراجعه به مطب چه مدارکی لازمه؟",
+    answer:
+      "در صورت داشتن سوابق پزشکی، آزمایش‌ها یا مدارک مرتبط، بهتره اون‌ها رو همراه داشته باشی.",
+  },
+  {
+    id: 4,
+    question: "هزینه ویزیت چقدره؟",
+    answer:
+      "هزینه ویزیت در بخش اطلاعات مطب و پروفایل پزشک نمایش داده شده.",
+  },
+  {
+    id: 5,
+    question: "آیا امکان مشاوره آنلاین وجود داره؟",
+    answer:
+      "نوع خدمات قابل ارائه توسط پزشک در بخش خدمات پزشکی پروفایل مشخص شده.",
+  },
+];
+
+
   return (
     <div>
       <ProfileHero doctor={doctor} />
@@ -129,6 +164,7 @@ const reviews: DoctorReview[] = [
       <DoctorAbout about={about} />
       <DoctorServices services={services} />
       <DoctorReviews  averageRating={4.5} reviews={reviews} totalReviews={128} />
+      <DoctorFAQ faqs={faqs}/>
     </div>
   );
 }
