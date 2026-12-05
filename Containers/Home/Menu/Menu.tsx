@@ -2,7 +2,7 @@
 
 import Button from "@/Components/Button/Button";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import { IoMenu } from "react-icons/io5";
 import "./menu.css";
 import HeaderItems from "../Header/Items";
@@ -56,7 +56,9 @@ export default function Menu() {
               <h1 className="text-[20px] font-bold text-center">دکترینو</h1>
             </Link>
 
-            <HeaderItems />
+            <Suspense fallback={<div />}>
+              <HeaderItems />
+            </Suspense>
 
             <Button theme="primary" className="mt-auto mb-5 h-max">
               ورود / ثبت‌نام

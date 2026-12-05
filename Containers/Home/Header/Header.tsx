@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import logo from "@/public/logo.png";
@@ -29,7 +29,9 @@ export default function Header() {
       </Link>
 
       <div className="hidden w-max lg:flex items-center gap-10">
-        <HeaderItems />
+        <Suspense fallback={<div />}>
+          <HeaderItems />
+        </Suspense>
       </div>
 
       <Button theme="primary" className="hidden lg:block h-max my-auto">

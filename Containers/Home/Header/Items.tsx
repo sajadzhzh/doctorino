@@ -5,38 +5,41 @@ import { usePathname } from "next/navigation";
 
 export default function HeaderItems() {
   const path = usePathname();
+
+  const items = [
+    { title: "صفحه اصلی", href: "/" },
+    { title: "پزشکان", href: "/doctors" },
+    { title: "خدمات", href: "/services" },
+    { title: "درباره ما", href: "/about" },
+    { title: "تماس با ما", href: "/contact" },
+  ];
+
   return (
     <>
-      <Link href={"/"} className="header-item group">
-        <div className={`my-auto ${path == "/" && "text-(--primary)"}`}>
-          صفحه اصلی
-        </div>
-        {path === "/" ? (
-          <div className="w-full border border-(--primary) mx-auto"></div>
-        ) : (
-          <div className="opacity-0 w-0 lg:group-hover:opacity-100 lg:group-hover:w-full border border-(--primary) mx-auto"></div>
-        )}
-      </Link>
-      <Link href={"/doctors"} className="header-item group">
-        <div className={`my-auto ${path == "/doctors" && "text-(--primary)"}`}>پزشکان</div>
-        {path === "/doctors" ? (
-          <div className="w-full border border-(--primary) mx-auto"></div>
-        ) : (
-          <div className="opacity-0 w-0 lg:group-hover:opacity-100 lg:group-hover:w-full border border-(--primary) mx-auto"></div>
-        )}{" "}
-      </Link>
-      <Link href={""} className="header-item group">
-        <div className="my-auto">خدمات</div>
-        <div className="opacity-0 w-0 lg:group-hover:opacity-100 lg:group-hover:w-full border border-(--primary) mx-auto"></div>
-      </Link>
-      <Link href={""} className="header-item group">
-        <div className="my-auto">درباره ما</div>
-        <div className="opacity-0 w-0 lg:group-hover:opacity-100 lg:group-hover:w-full border border-(--primary) mx-auto"></div>
-      </Link>
-      <Link href={""} className="header-item group">
-        <div className="my-auto">تماس با ما</div>
-        <div className="opacity-0 w-0 lg:group-hover:opacity-100 lg:group-hover:w-full border border-(--primary) mx-auto"></div>
-      </Link>
+      {items.map((item) => {
+        const isActive =
+          item.href === "/"
+            ? path === "/"
+            : path.startsWith(item.href);
+
+        return (
+          <Link
+            key={item.href}
+            href={item.href}
+            className={`header-item group ${isActive ? "text-(--primary)" : ""}`}
+          >
+            <div className="my-auto">{item.title}</div>
+
+            <div
+              className={`border border-(--primary) mx-auto transition-all ${
+                isActive
+                  ? "w-full opacity-100"
+                  : "w-0 opacity-0 lg:group-hover:w-full lg:group-hover:opacity-100"
+              }`}
+            />
+          </Link>
+        );
+      })}
     </>
   );
 }

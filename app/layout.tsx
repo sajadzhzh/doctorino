@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="fa" dir="rtl" className={`h-full antialiased`} data-scroll-behaviour="smooth">
+    <html lang="fa" dir="rtl" className={`h-full antialiased`} data-scroll-behavior="smooth">
       <body className="min-h-full">
         <Header />
         {children}
