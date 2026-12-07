@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Suspense } from "react";
@@ -12,6 +11,7 @@ import {
 } from "react-icons/fi";
 
 import "./BookingConfirmation.css";
+import PatientForm, { PatientFormData } from "../Patient Form/PatientForm";
 
 function BookingConfirmationContent() {
   const searchParams = useSearchParams();
@@ -21,14 +21,16 @@ function BookingConfirmationContent() {
   const time = searchParams.get("time") ?? "—";
   const price = Number(searchParams.get("price")) || 0;
 
+  const handlePatientSubmit = (data: PatientFormData) => {
+    console.log("Patient information:", data);
+  };
+
   return (
     <section className="booking-confirmation">
       <header className="booking-confirmation-header">
         <span>تکمیل رزرو</span>
         <h1>تأیید اطلاعات نوبت</h1>
-        <p>
-          اطلاعات نوبتت رو بررسی کن و مشخصات خودت رو وارد کن.
-        </p>
+        <p>اطلاعات نوبتت رو بررسی کن و مشخصات خودت رو وارد کن.</p>
       </header>
 
       <section className="booking-summary">
@@ -67,9 +69,7 @@ function BookingConfirmationContent() {
           <p>
             <FiCreditCard />
             <span>هزینه ویزیت:</span>
-            <strong>
-              {price.toLocaleString("fa-IR")} تومان
-            </strong>
+            <strong>{price.toLocaleString("fa-IR")} تومان</strong>
           </p>
         </div>
       </section>
@@ -78,7 +78,7 @@ function BookingConfirmationContent() {
         <h2>اطلاعات مراجعه‌کننده</h2>
         <p>مشخصات فردی که قرار است به پزشک مراجعه کند.</p>
 
-        {/* فرم اطلاعات بیمار را در مرحله بعد اضافه می‌کنیم */}
+        <PatientForm onSubmit={handlePatientSubmit} />
       </section>
     </section>
   );
