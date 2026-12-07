@@ -1,3 +1,4 @@
+import ServicesBenefits from "@/Containers/Services/Benefits/ServicesBenefits";
 import "./page.css";
 import ServicesHero from "@/Containers/Services/Hero/ServicesHero";
 import HowItWorks from "@/Containers/Services/HowItWorks/HowItWorks";
@@ -9,6 +10,7 @@ export default function ServicesPage() {
       <ServicesHero />
       <ServicesList />
       <HowItWorks />
+      <ServicesBenefits />
     </main>
   );
 }
