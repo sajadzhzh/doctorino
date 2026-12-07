@@ -1,0 +1,138 @@
+
+.how-it-works {
+  width: 100%;
+  padding-block: 85px;
+  background: var(--background);
+}
+
+.how-it-works-container {
+  width: 92%;
+  max-width: 1380px;
+  margin-inline: auto;
+}
+
+.how-it-works-header {
+  margin: 0 auto 55px;
+  text-align: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  z-index: 0;
+}
+
+.how-it-works-header > span {
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.how-it-works-header h2 {
+  margin-top: 13px;
+  color: var(--foreground);
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+.how-it-works-header p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+.how-it-works-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.how-it-works-step {
+  position: relative;
+  min-width: 0;
+  padding: 25px 22px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: var(--surface);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.how-it-works-step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(16, 42, 86, 0.06);
+}
+
+.how-it-works-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.how-it-works-step-number {
+  color: #cbdcf1;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.how-it-works-step-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 24px;
+}
+
+.how-it-works-step-content h3 {
+  margin-top: 25px;
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.9;
+}
+
+.how-it-works-step-content p {
+  margin-top: 11px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 2.3;
+}
+
+@media (max-width: 1050px) {
+  .how-it-works-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .how-it-works {
+    padding-block: 55px;
+  }
+
+  .how-it-works-header {
+    margin-bottom: 32px;
+    flex-direction: column;
+  }
+
+  .how-it-works-header h2 {
+    font-size: 21px;
+  }
+
+  .how-it-works-steps {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .how-it-works-step {
+    padding: 22px 20px;
+  }
+
+  .how-it-works-step-content h3 {
+    margin-top: 18px;
+  }
+}
