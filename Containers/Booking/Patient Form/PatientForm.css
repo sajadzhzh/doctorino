@@ -8,6 +8,7 @@
 .patient-form-header {
   margin-bottom: 25px;
   position: relative;
+  z-index: 0;
 }
 
 .patient-form-header h2 {

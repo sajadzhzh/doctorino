@@ -1,86 +1,112 @@
+
 "use client";
 
-import { Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import { Suspense, FormEvent } from "react";
+import { useSearchParams, useRouter } from "next/navigation";
 import {
   FiCalendar,
   FiClock,
-  FiMapPin,
   FiUser,
-  FiCreditCard,
+  FiArrowLeft,
 } from "react-icons/fi";
+import Button from "@/Components/Button/Button";
 
 import "./BookingConfirmation.css";
-import PatientForm, { PatientFormData } from "../Patient Form/PatientForm";
+import PatientForm from "../Patient Form/PatientForm";
+import BookingSubmit from "../Submit/BookingSubmit";
 
 function BookingConfirmationContent() {
   const searchParams = useSearchParams();
+  const router = useRouter();
 
   const doctor = searchParams.get("doctor") ?? "پزشک انتخاب‌شده";
   const date = searchParams.get("date") ?? "—";
   const time = searchParams.get("time") ?? "—";
   const price = Number(searchParams.get("price")) || 0;
 
-  const handlePatientSubmit = (data: PatientFormData) => {
-    console.log("Patient information:", data);
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+
+    const formData = new FormData(event.currentTarget);
+
+    const bookingData = {
+      doctor,
+      date,
+      time,
+      price,
+      fullName: formData.get("fullName"),
+      phone: formData.get("phone"),
+      nationalCode: formData.get("nationalCode"),
+      description: formData.get("description"),
+    };
+
+    console.log("Booking Data:", bookingData);
+
+    // در مرحله بعد، اطلاعات را به API ارسال می‌کنیم.
   };
 
   return (
-    <section className="booking-confirmation">
-      <header className="booking-confirmation-header">
-        <span>تکمیل رزرو</span>
-        <h1>تأیید اطلاعات نوبت</h1>
-        <p>اطلاعات نوبتت رو بررسی کن و مشخصات خودت رو وارد کن.</p>
-      </header>
+    <main className="booking-confirmation">
+      <div className="booking-confirmation-container">
 
-      <section className="booking-summary">
-        <h2>خلاصه نوبت انتخاب‌شده</h2>
+        <header className="booking-confirmation-header">
+          <span>تکمیل رزرو نوبت</span>
+          <h1>تأیید و ثبت نهایی نوبت</h1>
+          <p>
+            اطلاعات نوبت و مشخصات مراجعه‌کننده رو بررسی و تکمیل کن.
+          </p>
+        </header>
 
-        <div className="booking-summary-doctor">
-          <div className="booking-doctor-avatar">
-            <FiUser />
+        <form
+          className="booking-confirmation-form"
+          onSubmit={handleSubmit}
+        >
+          <section className="booking-summary">
+            <header className="booking-summary-header">
+              <h2>خلاصه نوبت انتخاب‌شده</h2>
+            </header>
+
+            <div className="booking-summary-details">
+              <div className="booking-summary-item">
+                <FiUser />
+                <div>
+                  <span>پزشک</span>
+                  <strong>{doctor}</strong>
+                </div>
+              </div>
+
+              <div className="booking-summary-item">
+                <FiCalendar />
+                <div>
+                  <span>تاریخ مراجعه</span>
+                  <strong>{date}</strong>
+                </div>
+              </div>
+
+              <div className="booking-summary-item">
+                <FiClock />
+                <div>
+                  <span>ساعت مراجعه</span>
+                  <strong>{time}</strong>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <PatientForm />
+
+          <BookingSubmit visitPrice={price} />
+
+          <div className="booking-confirmation-actions">
+            <Button theme="primary" type="submit" className="booking-confirmation-button">
+              ثبت نهایی نوبت
+              <FiArrowLeft />
+            </Button>
           </div>
+        </form>
 
-          <div>
-            <h3>{doctor}</h3>
-            <p>پزشک انتخاب‌شده در دکترینو</p>
-          </div>
-        </div>
-
-        <div className="booking-summary-details">
-          <p>
-            <FiCalendar />
-            <span>تاریخ مراجعه:</span>
-            <strong>{date}</strong>
-          </p>
-
-          <p>
-            <FiClock />
-            <span>ساعت مراجعه:</span>
-            <strong>{time}</strong>
-          </p>
-
-          <p>
-            <FiMapPin />
-            <span>محل مراجعه:</span>
-            <strong>مطب پزشک</strong>
-          </p>
-
-          <p>
-            <FiCreditCard />
-            <span>هزینه ویزیت:</span>
-            <strong>{price.toLocaleString("fa-IR")} تومان</strong>
-          </p>
-        </div>
-      </section>
-
-      <section className="booking-patient">
-        <h2>اطلاعات مراجعه‌کننده</h2>
-        <p>مشخصات فردی که قرار است به پزشک مراجعه کند.</p>
-
-        <PatientForm onSubmit={handlePatientSubmit} />
-      </section>
-    </section>
+      </div>
+    </main>
   );
 }
 
