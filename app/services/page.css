@@ -1,0 +1,17 @@
+
+.services-page {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--background);
+}
+
+.services-page section {
+  scroll-margin-top: 100px;
+}
+
+.services-page-container {
+  width: 92%;
+  max-width: 1380px;
+  margin-inline: auto;
+}
