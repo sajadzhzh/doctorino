@@ -17,12 +17,14 @@ const Themes = {
 export default function Button({
   children,
   className,
+  disabled,
   type = "button",
   theme,
   onClick,
 }: {
   children: ReactNode;
   className?: string;
+  disabled?: boolean;
   type?: "submit" | "reset" | "button";
   theme: Colors;
   onClick?: MouseEventHandler<HTMLButtonElement>;
@@ -33,6 +35,7 @@ export default function Button({
       className={`cursor-pointer py-2 px-4 rounded-3xl ${selectedColor.font} ${selectedColor.bg} ${selectedColor.hover} ${className}`}
       type={type}
       onClick={onClick}
+      disabled={disabled}
     >
       {children}
     </button>

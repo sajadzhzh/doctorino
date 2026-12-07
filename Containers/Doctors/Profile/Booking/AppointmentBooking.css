@@ -1,0 +1,251 @@
+
+.appointment-booking {
+  width: 100%;
+  padding: 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.appointment-booking-header {
+  margin-bottom: 30px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  z-index: 0;
+}
+
+.appointment-booking-header > span {
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.appointment-booking-header h2 {
+  margin-top: 10px;
+  color: var(--foreground);
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.appointment-booking-header p {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.appointment-date-section,
+.appointment-time-section {
+  margin-bottom: 30px;
+}
+
+.appointment-date-section h3,
+.appointment-time-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 18px;
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.appointment-date-section h3 svg,
+.appointment-time-section h3 svg {
+  color: var(--primary);
+  font-size: 19px;
+}
+
+.appointment-dates {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.appointment-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 16px 8px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--background);
+  color: var(--muted);
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.appointment-date:hover,
+.appointment-time:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.appointment-date strong {
+  color: var(--foreground);
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.appointment-date span,
+.appointment-date small {
+  font-size: 12px;
+}
+
+.appointment-date.active {
+  border-color: var(--primary);
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+.appointment-date.active strong {
+  color: var(--primary);
+}
+
+.appointment-times {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.appointment-time {
+  min-height: 45px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.appointment-time.active {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: white;
+}
+
+.appointment-time-hint {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.appointment-time-hint span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--success);
+}
+
+.appointment-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--background);
+}
+
+.appointment-summary-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.appointment-summary-info h3 {
+  margin-bottom: 5px;
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.appointment-summary-info p {
+  display: flex;
+  gap: 8px;
+  color: var(--foreground);
+  font-size: 12px;
+}
+
+.appointment-summary-info p span {
+  color: var(--muted);
+}
+
+.appointment-confirm-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 190px;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 10px;
+  background: var(--primary);
+  color: white;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.appointment-confirm-button:hover:not(:disabled) {
+  background: var(--primary-dark);
+}
+
+.appointment-confirm-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+    .appointment-booking-header{
+        flex-direction: column;
+        align-items: start;
+    }
+  .appointment-booking {
+    padding: 22px 16px;
+  }
+
+  .appointment-dates {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .appointment-times {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .appointment-summary {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .appointment-confirm-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .appointment-dates {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .appointment-times {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .appointment-booking-header h2 {
+    font-size: 18px;
+  }
+}
