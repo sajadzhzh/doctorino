@@ -1,0 +1,60 @@
+
+.success-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.success-appointments-link {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 10px 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.success-appointments-link:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.success-appointments-link svg {
+  font-size: 17px;
+}
+
+.success-home-link button {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 520px) {
+  .success-actions {
+    flex-direction: column;
+  }
+
+  .success-actions > * {
+    width: 100%;
+  }
+
+  .success-home-link button {
+    width: 100%;
+  }
+}

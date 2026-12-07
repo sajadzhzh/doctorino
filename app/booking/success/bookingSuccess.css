@@ -1,0 +1,13 @@
+
+.booking-success-page {
+  width: 100%;
+  min-height: 100vh;
+  padding-block: 40px 80px;
+  background: var(--background);
+}
+
+.booking-success-container {
+  width: 92%;
+  max-width: 900px;
+  margin-inline: auto;
+}
