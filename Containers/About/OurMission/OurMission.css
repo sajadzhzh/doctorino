@@ -1,0 +1,145 @@
+
+.our-mission {
+  width: 100%;
+  padding-block: 90px;
+  background: var(--background);
+}
+
+.our-mission-container {
+  width: 92%;
+  max-width: 1380px;
+  margin-inline: auto;
+}
+
+.our-mission-header {
+  margin: 0 auto 45px;
+  text-align: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  z-index: 0;
+}
+
+.our-mission-header > span {
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.our-mission-header h2 {
+  margin-top: 12px;
+  color: var(--foreground);
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.our-mission-header p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.our-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.our-mission-card {
+  position: relative;
+  min-height: 260px;
+  padding: 35px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  transition: 0.25s ease;
+}
+
+.our-mission-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+  box-shadow: 0 15px 35px rgba(16, 42, 86, 0.06);
+}
+
+.our-mission-card-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.our-mission-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 24px;
+}
+
+.our-mission-label {
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.our-mission-card h3 {
+  position: relative;
+  z-index: 1;
+  margin-top: 28px;
+  color: var(--foreground);
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.9;
+}
+
+.our-mission-card > p {
+  position: relative;
+  z-index: 1;
+  max-width: 520px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+.our-mission-decoration {
+  position: absolute;
+  left: 20px;
+  bottom: 10px;
+  color: rgba(22, 119, 210, 0.06);
+  font-size: 100px;
+}
+
+@media (max-width: 900px) {
+  .our-mission {
+    padding-block: 60px;
+  }
+
+  .our-mission-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .our-mission-header h2 {
+    font-size: 23px;
+  }
+
+  .our-mission-header {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .our-mission-card {
+    min-height: 230px;
+    padding: 25px;
+  }
+
+  .our-mission-card h3 {
+    font-size: 17px;
+  }
+}
