@@ -1,0 +1,237 @@
+
+.contact-form-section {
+  width: 100%;
+  padding-block: 80px;
+  background: var(--surface);
+}
+
+.contact-form-container {
+  width: 92%;
+  max-width: 1380px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: stretch;
+  gap: 35px;
+}
+
+/* Information panel */
+
+.contact-form-info {
+  padding: 40px 32px;
+  border-radius: 22px;
+  background: linear-gradient(145deg, #102A56, #1677D2);
+  color: #fff;
+}
+
+.contact-form-info-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.15);
+  font-size: 27px;
+}
+
+.contact-form-info h2 {
+  margin-top: 25px;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.9;
+}
+
+.contact-form-info > p {
+  margin-top: 12px;
+  color: #dbeafe;
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+.contact-form-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-top: 35px;
+}
+
+.contact-form-info-item > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #bfdbfe;
+  font-size: 21px;
+}
+
+.contact-form-info-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.contact-form-info-item strong {
+  font-size: 14px;
+}
+
+.contact-form-info-item span {
+  color: #dbeafe;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Form card */
+
+.contact-form-card {
+  padding: 35px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: var(--background);
+}
+
+.contact-form-card-header h2 {
+  color: var(--foreground);
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.contact-form-card-header {
+  position: relative;
+}
+
+.contact-form-card-header p {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.contact-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 18px;
+  margin-top: 28px;
+}
+
+.contact-form-field {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-form-full {
+  grid-column: 1 / -1;
+}
+
+.contact-form-field > span {
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.contact-form-field input,
+.contact-form-field select,
+.contact-form-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 15px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  outline: none;
+  background: var(--surface);
+  color: var(--foreground);
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s ease;
+}
+
+.contact-form-field input,
+.contact-form-field select {
+  min-height: 48px;
+}
+
+.contact-form-field textarea {
+  resize: vertical;
+  min-height: 130px;
+  line-height: 2;
+}
+
+.contact-form-field input:focus,
+.contact-form-field select:focus,
+.contact-form-field textarea:focus {
+  border-color: var(--primary);
+}
+
+.contact-form-field input::placeholder,
+.contact-form-field textarea::placeholder {
+  color: var(--muted);
+  opacity: 0.75;
+}
+
+.contact-form-submit {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 25px;
+}
+
+.contact-form-submit button {
+  min-width: 160px;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.contact-form-success {
+  margin-top: 20px;
+  padding: 12px 15px;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  background: #f0fdf4;
+  color: #15803d;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .contact-form-container {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form-info {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-form-section {
+    padding-block: 50px;
+  }
+
+  .contact-form-card {
+    padding: 22px 18px;
+  }
+
+  .contact-form-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .contact-form-full {
+    grid-column: auto;
+  }
+
+  .contact-form-info h2 {
+    font-size: 21px;
+  }
+
+  .contact-form-card-header h2 {
+    font-size: 19px;
+  }
+
+  .contact-form-submit button {
+    width: 100%;
+  }
+}
