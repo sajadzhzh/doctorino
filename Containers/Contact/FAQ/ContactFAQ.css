@@ -1,0 +1,124 @@
+.contact-faq {
+  width: 100%;
+  padding-block: 85px;
+  background: var(--background);
+}
+
+.contact-faq-container {
+  width: 92%;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.contact-faq-header {
+  margin-bottom: 40px;
+  text-align: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.contact-faq-header > span {
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.contact-faq-header h2 {
+  margin-top: 12px;
+  color: var(--foreground);
+  font-size: 27px;
+  font-weight: 900;
+}
+
+.contact-faq-header p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.contact-faq-list {
+  display: grid;
+  gap: 14px;
+}
+
+.contact-faq-item {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: var(--surface);
+  transition: border-color 0.2s ease;
+}
+
+.contact-faq-item[open] {
+  border-color: var(--primary);
+}
+
+.contact-faq-item summary {
+  min-height: 70px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--foreground);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.contact-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.contact-faq-icon {
+  flex-shrink: 0;
+  color: var(--primary);
+  font-size: 20px;
+  transition: transform 0.2s ease;
+}
+
+.contact-faq-item[open] .contact-faq-icon {
+  transform: rotate(45deg);
+}
+
+.contact-faq-answer {
+  padding: 0 22px 20px;
+}
+
+.contact-faq-answer p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+@media (max-width: 1000px) {
+  .contact-faq {
+    padding-block: 60px;
+  }
+
+  .contact-faq-header h2 {
+    font-size: 21px;
+  }
+
+  .contact-faq-header {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .contact-faq-header p {
+    font-size: 12px;
+  }
+
+  .contact-faq-item summary {
+    min-height: 65px;
+    padding: 15px;
+    font-size: 12px;
+  }
+
+  .contact-faq-answer {
+    padding: 0 15px 16px;
+  }
+}
