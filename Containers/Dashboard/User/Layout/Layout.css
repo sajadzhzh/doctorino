@@ -1,0 +1,33 @@
+
+.user-dashboard {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.dashboard-main {
+  min-height: 100vh;
+  margin-right: 255px;
+}
+
+.dashboard-content {
+  width: 100%;
+  max-width: 1500px;
+  padding: 30px;
+  margin-inline: auto;
+}
+
+@media (max-width: 900px) {
+  .dashboard-main {
+    margin-right: 0;
+  }
+
+  .dashboard-content {
+    padding: 22px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-content {
+    padding: 18px 14px;
+  }
+}
