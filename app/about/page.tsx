@@ -2,6 +2,7 @@ import AboutHero from "@/Containers/About/Hero/AboutHero";
 import "./aboutPage.css";
 import OurStory from "@/Containers/About/OurStory/OurStory";
 import OurMission from "@/Containers/About/OurMission/OurMission";
+import WhyChooseUs from "@/Containers/About/WhyChooseUs/WhyChooseUs";
 
 export default function AboutPage() {
   return (
@@ -9,6 +10,7 @@ export default function AboutPage() {
       <AboutHero />
       <OurStory />
       <OurMission />
+      <WhyChooseUs />
     </main>
   );
 }
