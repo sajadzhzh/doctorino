@@ -98,7 +98,7 @@ function BookingConfirmationContent() {
           <BookingSubmit visitPrice={price} />
 
           <div className="booking-confirmation-actions">
-            <Button theme="primary" type="submit" className="booking-confirmation-button">
+            <Button theme="primary" type="submit" className="booking-confirmation-button" onClick={()=>router.push("/booking/success")}>
               ثبت نهایی نوبت
               <FiArrowLeft />
             </Button>

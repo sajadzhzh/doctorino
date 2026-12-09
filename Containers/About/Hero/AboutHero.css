@@ -1,0 +1,142 @@
+
+.about-hero {
+  width: 100%;
+  padding-block: 70px;
+  background: var(--background);
+  margin-top: calc(var(--spacing) * 5);
+}
+
+.about-hero-container {
+  width: 92%;
+  max-width: 1380px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.about-hero-content {
+  min-width: 0;
+}
+
+.about-hero-label {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.about-hero-content h1 {
+  margin-top: 18px;
+  color: var(--foreground);
+  font-size: 38px;
+  font-weight: 900;
+  line-height: 1.9;
+}
+
+.about-hero-content h1 strong {
+  color: var(--primary);
+}
+
+.about-hero-content > p {
+  max-width: 600px;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 2.3;
+}
+
+.about-hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 22px;
+  margin-top: 25px;
+}
+
+.about-hero-features span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.about-hero-features svg {
+  color: var(--success);
+  font-size: 17px;
+}
+
+.about-hero-link {
+  display: inline-flex;
+  margin-top: 30px;
+  text-decoration: none;
+}
+
+.about-hero-link button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+}
+
+.about-hero-image {
+  position: relative;
+  width: 100%;
+  min-height: 400px;
+  aspect-ratio: 1 / 0.9;
+  overflow: hidden;
+  border-radius: 28px;
+  background: var(--primary-light);
+}
+
+.about-hero-image img {
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .about-hero-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-hero-content {
+    text-align: center;
+  }
+
+  .about-hero-content > p {
+    margin-inline: auto;
+  }
+
+  .about-hero-features {
+    justify-content: center;
+  }
+
+  .about-hero-image {
+    max-width: 650px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-hero {
+    padding-block: 40px;
+  }
+
+  .about-hero-content h1 {
+    font-size: 26px;
+  }
+
+  .about-hero-content > p {
+    font-size: 13px;
+  }
+
+  .about-hero-features {
+    align-items: center;
+  }
+
+  .about-hero-image {
+    min-height: 260px;
+  }
+}
