@@ -8,9 +8,11 @@ import "./header.css";
 import HeaderItems from "./Items";
 import Button from "@/Components/Button/Button";
 import Menu from "../Menu/Menu";
+import { useRouter } from "next/navigation";
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
+  const router = useRouter();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -34,7 +36,11 @@ export default function Header() {
         </Suspense>
       </div>
 
-      <Button theme="primary" className="hidden lg:block h-max my-auto">
+      <Button
+        theme="primary"
+        className="hidden lg:block h-max my-auto"
+        onClick={() => router.push("/login")}
+      >
         ورود / ثبت‌نام
       </Button>
 

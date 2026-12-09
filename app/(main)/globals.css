@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #1677D2;
+  --primary-hover: #11599c;
+  --primary-dark: #102A56;
+  --primary-light: #EAF3FF;
+  
+  --background: #F7F9FE;
+  --surface: #FFFFFF;
+  --surface-hover: #fafafa;
+  --backdrop: #102a567c;
+
+  --foreground: #172554;
+  --muted: #64748B;
+  --border: #E2E8F0;
+
+  --success: #16A36A;
+  --danger: #E5484D;
+
+  --spacing: 0.25rem;
+}
+
+@font-face {
+  font-family: "vazir";
+  src: url("../../public/fonts/Vazir/Vazir-Medium-FD.eot");
+  src:
+    url("../../public/fonts/Vazir/Vazir-Medium-FD.woff") format("woff"),
+    url("../../public/fonts/Vazir/Vazir-Medium-FD.ttf") format("opentype");
+}
+
+*{
+  transition: 0.25s all;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "vazir";
+}

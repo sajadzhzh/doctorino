@@ -23,10 +23,10 @@
 
 @font-face {
   font-family: "vazir";
-  src: url("../public/fonts/Vazir/Vazir-Medium-FD.eot");
+  src: url("../../public/fonts/Vazir/Vazir-Medium-FD.eot");
   src:
-    url("../public/fonts/Vazir/Vazir-Medium-FD.woff") format("woff"),
-    url("../public/fonts/Vazir/Vazir-Medium-FD.ttf") format("opentype");
+    url("../../public/fonts/Vazir/Vazir-Medium-FD.woff") format("woff"),
+    url("../../public/fonts/Vazir/Vazir-Medium-FD.ttf") format("opentype");
 }
 
 *{
