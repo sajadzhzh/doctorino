@@ -1,7 +1,7 @@
 import "./UserDashboard.css";
 import StatsCards from "./OverView/StatCards/StatsCards";
 import NextAppointmentContainer from "./OverView/NextAppointment/NextAppointmentContainer";
-import RecentAppointentsContainer from "./OverView/RecentAppointments/RecentAppointmentsContainer";
+import RecentAppointmentsContainer from "./OverView/RecentAppointments/RecentAppointmentsContainer";
 
 export default function UserDashboard() {
   return (
@@ -13,7 +13,7 @@ export default function UserDashboard() {
 
       <StatsCards />
       <NextAppointmentContainer />
-      <RecentAppointentsContainer />
+      <RecentAppointmentsContainer />
     </div>
   );
 }

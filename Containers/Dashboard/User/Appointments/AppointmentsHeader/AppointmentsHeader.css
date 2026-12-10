@@ -1,0 +1,67 @@
+
+.appointments-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.appointments-header-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.appointments-header-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 21px;
+}
+
+.appointments-header-title h2 {
+  color: var(--foreground);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.appointments-header-title p {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.appointments-total {
+  padding: 8px 13px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+@media (max-width: 500px) {
+  .appointments-header-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .appointments-header-title h2 {
+    font-size: 16px;
+  }
+
+  .appointments-header-title p {
+    font-size: 10px;
+  }
+
+  .appointments-total {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+}

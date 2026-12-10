@@ -21,6 +21,6 @@ const recentAppointments: RecentAppointmentData[] = [
   },
 ];
 
-export default function RecentAppointentsContainer() {
+export default function RecentAppointmentsContainer() {
   return <RecentAppointments appointments={recentAppointments} />;
 }

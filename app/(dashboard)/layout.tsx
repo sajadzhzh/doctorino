@@ -1,4 +1,4 @@
-import DashboardLayout from "@/Containers/Dashboard/User/Layout/Layout";
+import DashboardLayout from "@/Containers/Dashboard/MainLayout/Layout/Layout";
 import "./dashboard.css"
 
 export default function UserDashboardLayout({
