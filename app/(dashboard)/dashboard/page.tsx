@@ -1,8 +1,9 @@
+import UserDashboard from "@/Containers/Dashboard/User/UserDashboard";
 
 export default function DashboardPage() {
   return (
     <section>
-      <h2>به داشبورد دکترینو خوش اومدی!</h2>
+      <UserDashboard />
     </section>
   );
 }
