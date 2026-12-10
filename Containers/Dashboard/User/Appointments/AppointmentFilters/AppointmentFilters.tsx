@@ -1,4 +1,4 @@
-
+import Button from "@/Components/Button/Button";
 import "./AppointmentFilters.css";
 
 export type AppointmentFilterType =
@@ -31,7 +31,8 @@ export default function AppointmentFilters({
   return (
     <nav className="appointment-filters" aria-label="فیلتر نوبت‌ها">
       {filters.map((filter) => (
-        <button
+        <Button
+          theme="glass"
           key={filter.value}
           type="button"
           className={`appointment-filter ${
@@ -44,7 +45,7 @@ export default function AppointmentFilters({
           <span className="appointment-filter-count">
             {counts[filter.value].toLocaleString("fa-IR")}
           </span>
-        </button>
+        </Button>
       ))}
     </nav>
   );
