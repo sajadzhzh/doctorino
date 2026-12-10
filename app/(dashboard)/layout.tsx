@@ -1,5 +1,10 @@
 import DashboardLayout from "@/Containers/Dashboard/MainLayout/Layout/Layout";
 import "./dashboard.css"
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "داشبورد | دکترینو",
+};
 
 export default function UserDashboardLayout({
   children,

@@ -1,0 +1,124 @@
+
+.appointment-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.appointment-actions-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.appointment-cancel-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid #FECACA;
+  border-radius: 9px;
+  background: #FEF2F2;
+  color: var(--danger);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.appointment-cancel-button:hover {
+  background: #FEE2E2;
+}
+
+.appointment-back-link {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 15px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.appointment-back-link:hover {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.appointment-cancel-confirm {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px;
+  border: 1px solid #FECACA;
+  border-radius: 12px;
+  background: #FEF2F2;
+}
+
+.appointment-cancel-confirm strong {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--foreground);
+  font-size: 13px;
+}
+
+.appointment-cancel-confirm p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.appointment-cancel-confirm-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.appointment-cancel-confirm-actions button {
+  padding: 9px 13px;
+  border: 0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.appointment-cancel-confirm-actions button:first-child {
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.appointment-cancel-confirm-actions button:last-child {
+  background: var(--danger);
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .appointment-actions-main {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .appointment-actions-main > * {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .appointment-cancel-confirm {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .appointment-cancel-confirm-actions {
+    justify-content: flex-end;
+  }
+}
