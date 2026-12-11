@@ -1,0 +1,13 @@
+
+.settings-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 600px) {
+  .settings-page {
+    gap: 20px;
+  }
+}

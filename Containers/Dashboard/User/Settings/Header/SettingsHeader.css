@@ -1,0 +1,28 @@
+
+.settings-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings-header h2 {
+  color: var(--foreground);
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.settings-header p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+@media (max-width: 600px) {
+  .settings-header h2 {
+    font-size: 18px;
+  }
+
+  .settings-header p {
+    font-size: 11px;
+  }
+}
