@@ -1,6 +1,6 @@
 
 
-import AppointmentCard, { AppointmentData } from "@/Components/AppointmentCard/AppointmentCard";
+import AppointmentCard, { AppointmentData } from "@/Components/UserAppointmentCard/AppointmentCard";
 import "./AppointmentList.css";
 
 interface AppointmentListProps {

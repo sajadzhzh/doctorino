@@ -6,7 +6,7 @@ import { useMemo, useState } from "react";
 
 
 import "./History.css";
-import { AppointmentData } from "@/Components/AppointmentCard/AppointmentCard";
+import { AppointmentData } from "@/Components/UserAppointmentCard/AppointmentCard";
 import HistoryFilters, { HistoryFilterType } from "./Filters/HistoryFilters";
 import HistoryHeader from "./Header/HistoryHeader";
 import HistoryList from "./List/HistoryList";

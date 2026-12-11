@@ -1,0 +1,25 @@
+
+.doctor-appointment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.doctor-appointment-empty {
+  padding: 55px 20px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.doctor-appointment-empty h3 {
+  color: var(--foreground);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.doctor-appointment-empty p {
+  color: var(--muted);
+  font-size: 11px;
+}

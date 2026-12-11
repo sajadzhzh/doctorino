@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -13,11 +12,12 @@ import {
   FiSettings,
   FiLogOut,
   FiX,
+  FiUsers,
 } from "react-icons/fi";
 
 import "./Sidebar.css";
 
-const menuItems = [
+const userMenuItems = [
   { title: "نمای کلی", href: "/dashboard", icon: FiGrid },
   { title: "نوبت‌های من", href: "/dashboard/appointments", icon: FiCalendar },
   { title: "سوابق نوبت‌ها", href: "/dashboard/history", icon: FiClock },
@@ -25,6 +25,49 @@ const menuItems = [
   { title: "پروفایل من", href: "/dashboard/profile", icon: FiUser },
   { title: "اعلان‌ها", href: "/dashboard/notifications", icon: FiBell },
   { title: "تنظیمات", href: "/dashboard/settings", icon: FiSettings },
+];
+
+const doctorMenuItems = [
+  {
+    title: "نمای کلی",
+    href: "/dashboard",
+    icon: FiGrid,
+  },
+  {
+    title: "مدیریت نوبت‌ها",
+    href: "/dashboard/doctor/appointments",
+    icon: FiCalendar,
+  },
+  {
+    title: "سوابق نوبت‌ها",
+    href: "/dashboard/doctor/history",
+    icon: FiClock,
+  },
+  {
+    title: "بیماران من",
+    href: "/dashboard/doctor/patients",
+    icon: FiUsers,
+  },
+  {
+    title: "نظرات بیماران",
+    href: "/dashboard/doctor/reviews",
+    icon: FiMessageSquare,
+  },
+  {
+    title: "پروفایل و اطلاعات مطب",
+    href: "/dashboard/doctor/profile",
+    icon: FiUser,
+  },
+  {
+    title: "اعلان‌ها",
+    href: "/dashboard/notifications",
+    icon: FiBell,
+  },
+  {
+    title: "تنظیمات",
+    href: "/dashboard/settings",
+    icon: FiSettings,
+  },
 ];
 
 interface DashboardSidebarProps {
@@ -73,7 +116,7 @@ export default function DashboardSidebar({
           <span className="dashboard-nav-label">منوی اصلی</span>
 
           <ul>
-            {menuItems.map((item) => {
+            {doctorMenuItems.map((item) => {
               const Icon = item.icon;
               const active =
                 item.href === "/dashboard"

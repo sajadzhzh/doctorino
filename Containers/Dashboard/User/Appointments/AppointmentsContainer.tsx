@@ -8,7 +8,7 @@ import AppointmentFilters, {
 } from "./AppointmentFilters/AppointmentFilters";
 
 import "./Appointments.css";
-import { AppointmentData } from "@/Components/AppointmentCard/AppointmentCard";
+import { AppointmentData } from "@/Components/UserAppointmentCard/AppointmentCard";
 import AppointmentList from "./List/AppointmentList";
 
 const appointments: AppointmentData[] = [
