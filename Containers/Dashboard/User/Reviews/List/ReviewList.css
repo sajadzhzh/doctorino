@@ -1,0 +1,167 @@
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: var(--surface);
+}
+
+.review-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.review-doctor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.review-doctor img {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.review-doctor > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.review-doctor h3 {
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.review-doctor span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.review-status {
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.review-status.approved {
+  background: #E8F8F0;
+  color: #16A36A;
+}
+
+.review-status.pending {
+  background: #FFF4E5;
+  color: #D68A16;
+}
+
+.review-status.rejected {
+  background: #FEECEC;
+  color: #E5484D;
+}
+
+.review-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.review-rating,
+.review-date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+}
+
+.review-rating {
+  color: #D9941A;
+  font-weight: 700;
+}
+
+.review-rating svg {
+  fill: #F5B942;
+}
+
+.review-date {
+  color: var(--muted);
+}
+
+.review-comment {
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  color: var(--foreground);
+  font-size: 12px;
+  line-height: 2;
+}
+
+.reviews-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 220px;
+  padding: 25px;
+  border: 1px dashed var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  text-align: center;
+}
+
+.reviews-empty > svg {
+  color: var(--primary);
+  font-size: 30px;
+}
+
+.reviews-empty h3 {
+  color: var(--foreground);
+  font-size: 14px;
+}
+
+.reviews-empty p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 550px) {
+  .review-card {
+    padding: 15px;
+    gap: 14px;
+  }
+
+  .review-card-header {
+    align-items: flex-start;
+  }
+
+  .review-doctor img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .review-doctor h3 {
+    font-size: 12px;
+  }
+
+  .review-status {
+    padding: 5px 7px;
+    font-size: 9px;
+  }
+}
