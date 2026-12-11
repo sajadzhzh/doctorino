@@ -1,0 +1,62 @@
+
+.doctor-history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.doctor-history-header h2 {
+  color: var(--foreground);
+  font-size: 21px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.doctor-history-header p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.doctor-history-stats {
+  display: flex;
+  gap: 10px;
+}
+
+.doctor-history-stats div {
+  min-width: 90px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.doctor-history-stats strong {
+  color: var(--primary);
+  font-size: 18px;
+}
+
+.doctor-history-stats span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+@media (max-width: 700px) {
+  .doctor-history-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .doctor-history-stats {
+    width: 100%;
+  }
+
+  .doctor-history-stats div {
+    flex: 1;
+    min-width: 0;
+  }
+}
