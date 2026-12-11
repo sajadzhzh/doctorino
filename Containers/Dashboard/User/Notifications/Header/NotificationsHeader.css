@@ -1,0 +1,46 @@
+
+.notifications-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.notifications-header h2 {
+  color: var(--foreground);
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.notifications-header p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.notifications-count {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--primary-light);
+  border-radius: 10px;
+  color: var(--primary);
+}
+
+.notifications-count strong {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.notifications-count span {
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  .notifications-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
