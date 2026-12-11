@@ -1,0 +1,87 @@
+
+.doctor-appointment-actions-section {
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+
+.doctor-appointment-actions-section h3 {
+  color: var(--foreground);
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.doctor-appointment-action-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.doctor-appointment-action-buttons button,
+.doctor-appointment-actions-section > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.reject-appointment-button {
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--danger);
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.doctor-appointment-no-actions {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.doctor-appointment-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 20px;
+  color: var(--primary);
+  font-size: 11px;
+}
+
+.appointment-confirmation {
+  margin-top: 18px;
+  padding: 15px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.appointment-confirmation p {
+  color: var(--foreground);
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.appointment-confirmation > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.appointment-confirmation > div > button:last-child {
+  padding: 10px 15px;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}

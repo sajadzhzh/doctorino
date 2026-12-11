@@ -1,0 +1,73 @@
+
+.doctor-appointment-info {
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+
+.doctor-appointment-info > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.doctor-appointment-info h3 {
+  color: var(--foreground);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.doctor-appointment-info > header span {
+  color: var(--primary);
+  background: var(--primary-light);
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-size: 10px;
+}
+
+.doctor-appointment-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  padding-top: 20px;
+}
+
+.doctor-appointment-info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.appointment-info-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--primary);
+  background: var(--primary-light);
+  border-radius: 10px;
+}
+
+.doctor-appointment-info-item span {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  margin-bottom: 6px;
+}
+
+.doctor-appointment-info-item strong {
+  color: var(--foreground);
+  font-size: 12px;
+}
+
+@media (max-width: 550px) {
+  .doctor-appointment-info-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

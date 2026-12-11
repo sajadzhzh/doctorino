@@ -1,0 +1,85 @@
+
+.doctor-patient-info {
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+
+.doctor-patient-info header {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.doctor-patient-info h3 {
+  color: var(--foreground);
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.doctor-patient-info header p {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.doctor-patient-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  padding: 20px 0;
+}
+
+.doctor-patient-info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.doctor-patient-info-item > svg,
+.doctor-patient-description svg {
+  color: var(--primary);
+  font-size: 17px;
+  flex-shrink: 0;
+}
+
+.doctor-patient-info-item span {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  margin-bottom: 6px;
+}
+
+.doctor-patient-info-item strong {
+  color: var(--foreground);
+  font-size: 12px;
+}
+
+.doctor-patient-description {
+  padding: 14px;
+  background: var(--background);
+  border-radius: 10px;
+}
+
+.doctor-patient-description > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: var(--foreground);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.doctor-patient-description p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+@media (max-width: 550px) {
+  .doctor-patient-info-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

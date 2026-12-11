@@ -1,0 +1,27 @@
+
+.doctor-appointment-details-header a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--primary);
+  font-size: 11px;
+  margin-bottom: 18px;
+}
+
+.doctor-appointment-details-header h2 {
+  color: var(--foreground);
+  font-size: 21px;
+  font-weight: 800;
+  margin-bottom: 7px;
+}
+
+.doctor-appointment-details-header p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .doctor-appointment-details-header h2 {
+    font-size: 18px;
+  }
+}
