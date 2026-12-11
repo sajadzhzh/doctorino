@@ -1,0 +1,123 @@
+
+.doctor-recent-reviews {
+  width: 100%;
+  padding: 22px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.recent-reviews-header {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.recent-reviews-header h3 {
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.recent-reviews-header p {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.recent-reviews-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.recent-review-item {
+  display: flex;
+  gap: 13px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.recent-review-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.recent-review-avatar {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.recent-review-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recent-review-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.recent-review-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.recent-review-top h4 {
+  color: var(--foreground);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.recent-review-date {
+  color: #94A3B8;
+  font-size: 10px;
+}
+
+.recent-review-rating {
+  display: flex;
+  gap: 3px;
+  margin: 8px 0;
+  color: #CBD5E1;
+  font-size: 13px;
+}
+
+.recent-review-rating .filled {
+  color: #F59E0B;
+  fill: #F59E0B;
+}
+
+.recent-review-content > p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.recent-reviews-empty {
+  padding: 35px 10px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .doctor-recent-reviews {
+    padding: 18px;
+  }
+
+  .recent-review-top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+}
