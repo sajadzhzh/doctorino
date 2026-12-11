@@ -1,6 +1,7 @@
 
 import "./DoctorDashboard.css";
 import DoctorStatsCards from "./Overview/StatsCards/DoctorStatsCards";
+import TodayAppointmentsContainer from "./Overview/TodayAppointments/TodayAppointments";
 import DoctorWelcome from "./Overview/Welcome/DoctorWelcome";
 
 export default function DoctorDashboard() {
@@ -8,6 +9,7 @@ export default function DoctorDashboard() {
     <div className="doctor-dashboard">
       <DoctorWelcome />
       <DoctorStatsCards />
+      <TodayAppointmentsContainer />
     </div>
   );
 }
