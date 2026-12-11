@@ -1,0 +1,154 @@
+
+.patient-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.patient-card:hover {
+  border-color: #bfdbfe;
+  box-shadow: 0 4px 16px rgba(22, 119, 210, 0.06);
+}
+
+.patient-card-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 190px;
+}
+
+.patient-card-avatar {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf3ff;
+  color: #1677d2;
+  border-radius: 50%;
+  font-size: 23px;
+}
+
+.patient-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.patient-card-info h3 {
+  margin: 0;
+  color: #172554;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.patient-card-phone {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #64748b;
+  font-size: 12px;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.patient-card-phone svg {
+  font-size: 14px;
+}
+
+.patient-card-details {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.patient-card-detail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.patient-card-detail-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f5f9;
+  color: #64748b;
+  border-radius: 10px;
+  font-size: 17px;
+}
+
+.patient-card-detail > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.patient-card-label {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.patient-card-detail strong {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.patient-card-link {
+  flex-shrink: 0;
+  padding: 9px 14px;
+  background: #eaf3ff;
+  color: #1677d2;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.patient-card-link:hover {
+  background: #dbeafe;
+}
+
+@media (max-width: 768px) {
+  .patient-card {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .patient-card-main {
+    width: 100%;
+  }
+
+  .patient-card-details {
+    flex: 1;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .patient-card-link {
+    align-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .patient-card {
+    padding: 16px;
+  }
+
+  .patient-card-details {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,17 @@
+
+.doctor-patients {
+  width: 100%;
+}
+
+.patients-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 576px) {
+  .patients-toolbar {
+    width: 100%;
+  }
+}
