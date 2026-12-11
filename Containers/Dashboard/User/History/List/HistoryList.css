@@ -1,0 +1,32 @@
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.history-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 220px;
+  padding: 25px;
+  border: 1px dashed var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  text-align: center;
+}
+
+.history-empty h3 {
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.history-empty p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}

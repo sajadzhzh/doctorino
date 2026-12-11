@@ -1,0 +1,57 @@
+
+.history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.history-header-title {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history-header-title h1 {
+  color: var(--foreground);
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.history-header-title p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.history-header-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border-radius: 10px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.history-header-count svg {
+  font-size: 16px;
+}
+
+@media (max-width: 600px) {
+  .history-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .history-header-title h1 {
+    font-size: 18px;
+  }
+
+  .history-header-title p {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,59 @@
+
+.history-filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.history-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.history-filter:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.history-filter.active {
+  background: var(--primary-light);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.history-filter-count {
+  min-width: 20px;
+  padding: 2px 5px;
+  border-radius: 5px;
+  background: rgba(100, 116, 139, 0.1);
+  text-align: center;
+  font-size: 10px;
+}
+
+.history-filter.active .history-filter-count {
+  background: var(--primary);
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .history-filters {
+    gap: 7px;
+  }
+
+  .history-filter {
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+}
