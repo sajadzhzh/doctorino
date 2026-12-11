@@ -1,0 +1,90 @@
+
+.personal-info {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.personal-info-header {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.personal-info-header h3 {
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.personal-info-header p {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.personal-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 18px;
+}
+
+.personal-info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.personal-info-item > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 17px;
+}
+
+.personal-info-item > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.personal-info-item small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.personal-info-item strong {
+  overflow-wrap: anywhere;
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .personal-info {
+    padding: 17px;
+    gap: 18px;
+  }
+
+  .personal-info-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .personal-info-item > span {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+  }
+}

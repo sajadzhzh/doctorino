@@ -1,0 +1,104 @@
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.profile-card-main {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 76px;
+  height: 76px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 30px;
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-card-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.profile-card-identity h2 {
+  color: var(--foreground);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.profile-card-phone,
+.profile-card-member {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.profile-account-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.profile-account-status.active {
+  background: #E8F8F0;
+  color: #16A36A;
+}
+
+.profile-account-status.inactive {
+  background: #FEECEC;
+  color: #E5484D;
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 17px;
+  }
+
+  .profile-avatar {
+    width: 62px;
+    height: 62px;
+    border-radius: 14px;
+    font-size: 25px;
+  }
+
+  .profile-card-identity h2 {
+    font-size: 15px;
+  }
+
+  .profile-card-phone,
+  .profile-card-member {
+    font-size: 11px;
+  }
+}
