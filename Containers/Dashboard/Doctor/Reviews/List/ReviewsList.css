@@ -1,0 +1,38 @@
+
+.doctor-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.doctor-reviews-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 30px 20px;
+  background: #fff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.doctor-reviews-empty > svg {
+  margin-bottom: 14px;
+  color: #1677d2;
+  font-size: 30px;
+}
+
+.doctor-reviews-empty h3 {
+  margin: 0 0 8px;
+  color: #172554;
+  font-size: 14px;
+}
+
+.doctor-reviews-empty p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.8;
+}
