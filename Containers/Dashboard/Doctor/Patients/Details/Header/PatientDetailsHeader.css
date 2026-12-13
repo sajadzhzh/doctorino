@@ -1,0 +1,104 @@
+
+.patient-details-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.patient-details-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.patient-details-back {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  color: #64748b;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.patient-details-back:hover {
+  color: #1677d2;
+}
+
+.patient-details-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.patient-details-avatar {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf3ff;
+  color: #1677d2;
+  border-radius: 14px;
+  font-size: 25px;
+}
+
+.patient-details-title h1 {
+  margin: 0 0 7px;
+  color: #172554;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.patient-details-title p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.patient-details-contact {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.patient-details-contact span,
+.patient-details-contact a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #64748b;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.patient-details-contact a svg {
+  color: #1677d2;
+}
+
+@media (max-width: 650px) {
+  .patient-details-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .patient-details-contact {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 400px) {
+  .patient-details-header {
+    padding: 18px;
+  }
+
+  .patient-details-title h1 {
+    font-size: 16px;
+  }
+}

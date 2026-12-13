@@ -1,0 +1,106 @@
+
+.patient-notes {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.patient-notes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  color: #1677d2;
+  font-size: 19px;
+}
+
+.patient-notes-header h2 {
+  margin: 0;
+  color: #172554;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.patient-notes-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.patient-notes-form textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 13px;
+  resize: vertical;
+  outline: none;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #fff;
+  color: #172554;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.9;
+  transition: border-color 0.2s ease;
+}
+
+.patient-notes-form textarea:focus {
+  border-color: #1677d2;
+}
+
+.patient-notes-form textarea::placeholder {
+  color: #94a3b8;
+}
+
+.patient-notes-form button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.patient-notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.patient-note-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px;
+  background: #f8fafc;
+  border-radius: 9px;
+}
+
+.patient-note-item svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #1677d2;
+  font-size: 16px;
+}
+
+.patient-note-item p {
+  margin: 0;
+  color: #475569;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.patient-notes-empty {
+  margin: 0;
+  padding: 18px;
+  color: #94a3b8;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .patient-notes {
+    padding: 18px;
+  }
+}
