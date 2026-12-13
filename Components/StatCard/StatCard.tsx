@@ -12,6 +12,14 @@ export interface StatCardProps {
   color?: "blue" | "green" | "purple" | "orange";
 }
 
+export interface AdminStat {
+  title: string;
+  value: string;
+  description: string;
+  icon: IconType;
+  color: "blue" | "green" | "purple" | "orange";
+}
+
 export default function StatCard({
   title,
   value,
