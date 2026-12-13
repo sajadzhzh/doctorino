@@ -1,0 +1,218 @@
+
+.doctor-visit-settings {
+  width: 100%;
+  padding: 26px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.visit-settings-header {
+  margin-bottom: 28px;
+}
+
+.visit-settings-header h2 {
+  margin: 0 0 8px;
+  color: var(--foreground);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.visit-settings-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.visit-settings-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 18px;
+}
+
+.visit-settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.visit-settings-field.full-width,
+.visit-type-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.visit-settings-field > label,
+.visit-type-field legend {
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.visit-settings-field input:not([type="checkbox"]),
+.visit-settings-field select,
+.visit-settings-field textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--foreground);
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.visit-settings-field input:not([type="checkbox"]),
+.visit-settings-field select {
+  height: 46px;
+  padding: 0 13px;
+}
+
+.visit-settings-field textarea {
+  min-height: 110px;
+  padding: 13px;
+  line-height: 1.9;
+  resize: vertical;
+}
+
+.visit-settings-field input:focus,
+.visit-settings-field select:focus,
+.visit-settings-field textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.visit-settings-input-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.visit-settings-input-icon > svg {
+  position: absolute;
+  right: 13px;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.visit-settings-input-icon input,
+.visit-settings-input-icon select {
+  padding-right: 40px !important;
+}
+
+.visit-type-field {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.visit-type-field legend {
+  margin-bottom: 12px;
+}
+
+.visit-type-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.visit-type-options label {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.visit-type-options label.selected {
+  border-color: var(--primary);
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+.visit-type-options input {
+  accent-color: var(--primary);
+}
+
+.visit-type-options svg {
+  font-size: 18px;
+}
+
+.new-patient-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.new-patient-toggle span {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.new-patient-toggle strong {
+  color: var(--foreground);
+  font-size: 13px;
+}
+
+.new-patient-toggle small {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.new-patient-toggle input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.visit-settings-message {
+  margin: 18px 0 0;
+  color: var(--primary);
+  font-size: 12px;
+}
+
+.visit-settings-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 28px;
+}
+
+@media (max-width: 640px) {
+  .doctor-visit-settings {
+    padding: 18px;
+  }
+
+  .visit-settings-fields {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .visit-settings-field.full-width,
+  .visit-type-field.full-width {
+    grid-column: auto;
+  }
+
+  .visit-type-options {
+    grid-template-columns: 1fr;
+  }
+
+  .visit-type-options label {
+    min-height: 58px;
+  }
+}

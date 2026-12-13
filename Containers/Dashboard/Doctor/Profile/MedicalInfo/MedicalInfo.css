@@ -1,0 +1,112 @@
+
+.doctor-medical-info {
+  width: 100%;
+  padding: 26px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.medical-info-header {
+  margin-bottom: 28px;
+}
+
+.medical-info-header h2 {
+  margin: 0 0 8px;
+  color: var(--foreground);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.medical-info-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.medical-info-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 18px;
+}
+
+.medical-info-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.medical-info-field label {
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.medical-info-field input,
+.medical-info-field select {
+  width: 100%;
+  height: 46px;
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--foreground);
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.medical-info-field input:focus,
+.medical-info-field select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.medical-info-field input::placeholder {
+  color: #94a3b8;
+}
+
+.medical-info-input-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.medical-info-input-icon > svg {
+  position: absolute;
+  right: 13px;
+  z-index: 1;
+  color: var(--muted);
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.medical-info-input-icon input,
+.medical-info-input-icon select {
+  padding-right: 40px;
+}
+
+.medical-info-message {
+  margin: 18px 0 0;
+  color: var(--primary);
+  font-size: 12px;
+}
+
+.medical-info-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 28px;
+}
+
+@media (max-width: 640px) {
+  .doctor-medical-info {
+    padding: 18px;
+  }
+
+  .medical-info-fields {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
