@@ -13,6 +13,8 @@ import {
   FiLogOut,
   FiX,
   FiUsers,
+  FiUserCheck,
+  FiClipboard,
 } from "react-icons/fi";
 
 import "./Sidebar.css";
@@ -57,6 +59,44 @@ const doctorMenuItems = [
     title: "پروفایل و اطلاعات مطب",
     href: "/dashboard/doctor/profile",
     icon: FiUser,
+  },
+  {
+    title: "اعلان‌ها",
+    href: "/dashboard/notifications",
+    icon: FiBell,
+  },
+  {
+    title: "تنظیمات",
+    href: "/dashboard/settings",
+    icon: FiSettings,
+  },
+];
+
+const adminMenuItems = [
+  {
+    title: "نمای کلی",
+    href: "/dashboard",
+    icon: FiGrid,
+  },
+  {
+    title: "مدیریت کاربران",
+    href: "/dashboard/admin/users",
+    icon: FiUsers,
+  },
+  {
+    title: "مدیریت پزشکان",
+    href: "/dashboard/admin/doctors",
+    icon: FiUserCheck,
+  },
+  {
+    title: "درخواست‌های پزشکان",
+    href: "/dashboard/admin/doctor-requests",
+    icon: FiClipboard,
+  },
+  {
+    title: "مدیریت نوبت‌ها",
+    href: "/dashboard/admin/appointments",
+    icon: FiCalendar,
   },
   {
     title: "اعلان‌ها",
@@ -116,7 +156,7 @@ export default function DashboardSidebar({
           <span className="dashboard-nav-label">منوی اصلی</span>
 
           <ul>
-            {doctorMenuItems.map((item) => {
+            {adminMenuItems.map((item) => {
               const Icon = item.icon;
               const active =
                 item.href === "/dashboard"

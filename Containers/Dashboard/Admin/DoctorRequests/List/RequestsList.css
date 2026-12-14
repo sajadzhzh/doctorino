@@ -1,0 +1,20 @@
+
+.admin-doctor-requests-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-doctor-requests-empty {
+  padding: 45px 20px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.admin-doctor-requests-empty p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}

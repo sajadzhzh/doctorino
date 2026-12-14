@@ -1,0 +1,131 @@
+
+.admin-doctor-request-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: 0.2s ease;
+}
+
+.admin-doctor-request-card:hover {
+  border-color: var(--primary);
+}
+
+.admin-doctor-request-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 22px;
+}
+
+.admin-doctor-request-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-doctor-request-info h3 {
+  margin: 0 0 7px;
+  color: var(--foreground);
+  font-size: 14px;
+}
+
+.admin-doctor-request-info > p {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.admin-doctor-request-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.admin-doctor-request-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.admin-doctor-request-meta svg {
+  font-size: 13px;
+}
+
+.admin-doctor-request-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.admin-doctor-request-status {
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.admin-doctor-request-status.pending {
+  color: #B7791F;
+  background: #FFF7E6;
+}
+
+.admin-doctor-request-status.approved {
+  color: var(--success);
+  background: #E8F8F0;
+}
+
+.admin-doctor-request-status.rejected {
+  color: var(--danger);
+  background: #FEECEC;
+}
+
+.admin-doctor-request-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--primary);
+  font-size: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.admin-doctor-request-link:hover {
+  color: var(--primary-dark);
+}
+
+@media (max-width: 768px) {
+  .admin-doctor-request-card {
+    flex-wrap: wrap;
+  }
+
+  .admin-doctor-request-actions {
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+}
+
+@media (max-width: 450px) {
+  .admin-doctor-request-card {
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .admin-doctor-request-meta {
+    flex-direction: column;
+    gap: 7px;
+  }
+}
