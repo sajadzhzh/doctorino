@@ -1,0 +1,77 @@
+
+.admin-users-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.admin-users-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.admin-users-heading > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 22px;
+}
+
+.admin-users-heading h1 {
+  margin: 0 0 8px;
+  color: var(--foreground);
+  font-size: 19px;
+}
+
+.admin-users-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.admin-users-summary {
+  display: flex;
+  gap: 24px;
+}
+
+.admin-users-summary div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.admin-users-summary span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.admin-users-summary strong {
+  color: var(--foreground);
+  font-size: 19px;
+}
+
+@media (max-width: 650px) {
+  .admin-users-header {
+    padding: 17px;
+  }
+
+  .admin-users-summary {
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+  }
+}

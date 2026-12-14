@@ -1,0 +1,147 @@
+
+.admin-user-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  transition: 0.2s ease;
+}
+
+.admin-user-card:hover {
+  border-color: var(--primary);
+}
+
+.admin-user-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 21px;
+}
+
+.admin-user-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-user-info h3 {
+  margin: 0 0 5px;
+  color: var(--foreground);
+  font-size: 13px;
+}
+
+.admin-user-email {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.admin-user-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 9px;
+}
+
+.admin-user-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.admin-user-meta svg {
+  font-size: 13px;
+}
+
+.admin-user-labels {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.admin-user-role,
+.admin-user-status {
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.admin-user-role.patient {
+  color: var(--primary);
+  background: var(--primary-light);
+}
+
+.admin-user-role.doctor {
+  color: #7C3AED;
+  background: #F3E8FF;
+}
+
+.admin-user-role.admin {
+  color: #B7791F;
+  background: #FFF7E6;
+}
+
+.admin-user-status.active {
+  color: var(--success);
+  background: #E8F8F0;
+}
+
+.admin-user-status.inactive {
+  color: var(--danger);
+  background: #FEECEC;
+}
+
+.admin-user-details-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  color: var(--primary);
+  font-size: 11px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+@media (max-width: 850px) {
+  .admin-user-card {
+    flex-wrap: wrap;
+  }
+
+  .admin-user-info {
+    flex-basis: calc(100% - 65px);
+  }
+
+  .admin-user-labels {
+    margin-right: 60px;
+  }
+
+  .admin-user-details-link {
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-user-card {
+    padding: 14px;
+  }
+
+  .admin-user-labels {
+    margin-right: 0;
+  }
+
+  .admin-user-meta {
+    flex-direction: column;
+    gap: 7px;
+  }
+}

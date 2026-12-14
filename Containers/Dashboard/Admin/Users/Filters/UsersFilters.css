@@ -1,0 +1,47 @@
+
+.admin-users-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.admin-users-filters input,
+.admin-users-filters select {
+  min-width: 160px;
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  outline: none;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: inherit;
+  font-size: 11px;
+}
+
+.admin-users-filters input {
+  flex: 1;
+  min-width: 240px;
+}
+
+.admin-users-filters input:focus,
+.admin-users-filters select:focus {
+  border-color: var(--primary);
+}
+
+@media (max-width: 600px) {
+  .admin-users-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-users-filters input,
+  .admin-users-filters select {
+    width: 100%;
+    min-width: 0;
+  }
+}
