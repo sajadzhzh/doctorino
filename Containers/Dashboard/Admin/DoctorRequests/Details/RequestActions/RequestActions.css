@@ -1,0 +1,122 @@
+
+.admin-request-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.admin-request-actions-info {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+}
+
+.admin-request-actions-info svg {
+  color: var(--primary);
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.admin-request-actions-info p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.admin-request-actions-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admin-request-actions-buttons > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.admin-request-reject-button {
+  padding: 11px 18px;
+  border: 1px solid var(--danger);
+  border-radius: 9px;
+  background: transparent;
+  color: var(--danger);
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.admin-request-reject-button:hover {
+  background: #FEECEC;
+}
+
+.admin-request-action-message {
+  margin: 0;
+  color: var(--success);
+  font-size: 12px;
+}
+
+.admin-request-final-status {
+  padding: 18px;
+  border-radius: 12px;
+  background: var(--background);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.admin-request-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgb(15 23 42 / 45%);
+}
+
+.admin-request-dialog {
+  width: 100%;
+  max-width: 400px;
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: 0 15px 50px rgb(0 0 0 / 12%);
+}
+
+.admin-request-dialog h3 {
+  margin: 0 0 12px;
+  color: var(--foreground);
+  font-size: 16px;
+}
+
+.admin-request-dialog p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.admin-request-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.admin-request-dialog-actions > button:first-child {
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: transparent;
+  color: var(--foreground);
+  font-family: inherit;
+  cursor: pointer;
+}

@@ -1,0 +1,15 @@
+
+.admin-doctor-details-section {
+  width: 100%;
+}
+
+.admin-doctor-details-section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-doctor-details-section-header svg {
+  color: var(--primary);
+  font-size: 19px;
+}
