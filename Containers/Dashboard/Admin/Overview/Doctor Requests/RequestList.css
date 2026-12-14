@@ -1,0 +1,15 @@
+
+.admin-request-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-request-empty {
+  padding: 30px 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  background: var(--background);
+  border-radius: 12px;
+}
