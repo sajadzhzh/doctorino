@@ -1,0 +1,138 @@
+
+.admin-appointment-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  transition: 0.2s ease;
+}
+
+.admin-appointment-card:hover {
+  border-color: var(--primary);
+}
+
+.admin-appointment-people {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 28px;
+}
+
+.admin-appointment-person {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.admin-appointment-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  font-size: 18px;
+}
+
+.admin-appointment-icon.patient {
+  color: var(--primary);
+  background: var(--primary-light);
+}
+
+.admin-appointment-icon.doctor {
+  color: var(--success);
+  background: #E8F8F0;
+}
+
+.admin-appointment-person div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.admin-appointment-person strong {
+  color: var(--foreground);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-appointment-person small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.admin-appointment-date {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.admin-appointment-date span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.admin-appointment-date svg {
+  font-size: 14px;
+}
+
+.admin-appointment-status {
+  flex-shrink: 0;
+  padding: 7px 11px;
+  border-radius: 8px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.admin-appointment-status.pending {
+  color: #B7791F;
+  background: #FFF7E6;
+}
+
+.admin-appointment-status.confirmed {
+  color: var(--primary);
+  background: var(--primary-light);
+}
+
+.admin-appointment-status.completed {
+  color: var(--success);
+  background: #E8F8F0;
+}
+
+.admin-appointment-status.cancelled {
+  color: var(--danger);
+  background: #FEECEC;
+}
+
+@media (max-width: 900px) {
+  .admin-appointment-card {
+    flex-wrap: wrap;
+  }
+
+  .admin-appointment-people {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .admin-appointment-people {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .admin-appointment-card {
+    align-items: flex-start;
+  }
+}

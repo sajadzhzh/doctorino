@@ -1,0 +1,54 @@
+
+.admin-recent-appointments {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.admin-recent-appointments-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-recent-appointments-header h2 {
+  margin: 0 0 8px;
+  color: var(--foreground);
+  font-size: 16px;
+}
+
+.admin-recent-appointments-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.admin-all-appointments-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  color: var(--primary);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.admin-all-appointments-link:hover {
+  color: var(--primary-dark);
+}
+
+@media (max-width: 600px) {
+  .admin-recent-appointments {
+    padding: 16px;
+  }
+
+  .admin-recent-appointments-header {
+    align-items: flex-start;
+  }
+}
