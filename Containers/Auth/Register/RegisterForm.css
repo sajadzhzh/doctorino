@@ -293,3 +293,42 @@
     padding: 25px 18px;
   }
 }
+
+
+
+.register-input-wrapper.has-error {
+  border-color: var(--danger);
+  background: #fffafa;
+}
+
+.register-input-wrapper.has-error:focus-within {
+  border-color: var(--danger);
+  box-shadow: 0 0 0 3px rgba(229, 72, 77, 0.1);
+}
+
+.register-error {
+  display: block;
+  margin-top: 2px;
+  color: var(--danger);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.register-success {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 12px;
+  border: 1px solid rgba(22, 163, 106, 0.2);
+  border-radius: 10px;
+  background: #f0fdf4;
+  color: var(--success);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.register-success svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  font-size: 17px;
+}
