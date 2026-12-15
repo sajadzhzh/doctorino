@@ -1,0 +1,119 @@
+
+.user-details-header {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.user-details-header-top {
+  margin-bottom: 24px;
+}
+
+.user-details-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #64748b;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.2s;
+}
+
+.user-details-back:hover {
+  color: #1677d2;
+}
+
+.user-details-header-content {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.user-details-avatar {
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: #eaf3ff;
+  color: #1677d2;
+  font-size: 34px;
+}
+
+.user-details-header-info h1 {
+  font-size: 20px;
+  font-weight: 800;
+  color: #172554;
+  margin: 0 0 8px;
+}
+
+.user-details-header-info p {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0 0 12px;
+}
+
+.user-details-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.user-role-badge,
+.user-status-badge {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.role-patient {
+  background: #eaf3ff;
+  color: #1677d2;
+}
+
+.role-doctor {
+  background: #f3e8ff;
+  color: #9333ea;
+}
+
+.role-admin {
+  background: #fff4e5;
+  color: #d97706;
+}
+
+.status-active {
+  background: #e8f8ef;
+  color: #16a36a;
+}
+
+.status-inactive {
+  background: #fff0f0;
+  color: #e5484d;
+}
+
+@media (max-width: 576px) {
+  .user-details-header {
+    padding: 18px;
+  }
+
+  .user-details-header-content {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .user-details-avatar {
+    width: 58px;
+    height: 58px;
+    font-size: 26px;
+  }
+
+  .user-details-header-info h1 {
+    font-size: 16px;
+  }
+}
