@@ -1,0 +1,113 @@
+
+.admin-appointments-header {
+  margin-bottom: 24px;
+}
+
+.admin-appointments-heading {
+  margin-bottom: 22px;
+}
+
+.admin-appointments-heading h1 {
+  margin: 0 0 9px;
+  color: #172554;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.admin-appointments-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.admin-appointments-summary {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.admin-appointments-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 16px 13px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+}
+
+.admin-appointments-summary-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  font-size: 18px;
+}
+
+.admin-appointments-summary-card > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-appointments-summary-card span {
+  color: #64748b;
+  font-size: 10px;
+}
+
+.admin-appointments-summary-card strong {
+  color: #172554;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.admin-appointments-summary-card.blue .admin-appointments-summary-icon {
+  background: #eaf3ff;
+  color: #1677d2;
+}
+
+.admin-appointments-summary-card.orange .admin-appointments-summary-icon {
+  background: #fff4e5;
+  color: #d97706;
+}
+
+.admin-appointments-summary-card.green .admin-appointments-summary-icon {
+  background: #e8f8ef;
+  color: #16a36a;
+}
+
+.admin-appointments-summary-card.purple .admin-appointments-summary-icon {
+  background: #f3e8ff;
+  color: #9333ea;
+}
+
+.admin-appointments-summary-card.red .admin-appointments-summary-icon {
+  background: #fff0f0;
+  color: #e5484d;
+}
+
+@media (max-width: 1100px) {
+  .admin-appointments-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .admin-appointments-heading h1 {
+    font-size: 19px;
+  }
+
+  .admin-appointments-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 380px) {
+  .admin-appointments-summary {
+    grid-template-columns: 1fr;
+  }
+}
