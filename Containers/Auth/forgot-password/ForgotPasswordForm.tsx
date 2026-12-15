@@ -4,17 +4,31 @@
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { FiPhone, FiArrowLeft, FiCheckCircle } from "react-icons/fi";
+import { HiShieldCheck } from "react-icons/hi";
 
 import Button from "@/Components/Button/Button";
 import "./ForgotPasswordForm.css";
-import { HiShieldCheck } from "react-icons/hi";
 
 export default function ForgotPasswordForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [phone, setPhone] = useState("");
+  const [error, setError] = useState("");
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+
+    if (!/^09\d{9}$/.test(phone)) {
+      setError("شماره موبایل باید ۱۱ رقم و با ۰۹ شروع شود.");
+      return;
+    }
+
+    setError("");
     setSubmitted(true);
+  };
+
+  const handlePhoneChange = (value: string) => {
+    setPhone(value.replace(/\D/g, "").slice(0, 11));
+    setError("");
   };
 
   return (
@@ -48,22 +62,37 @@ export default function ForgotPasswordForm() {
               </p>
             </header>
 
-            <form className="forgot-form" onSubmit={handleSubmit}>
+            <form
+              className="forgot-form"
+              onSubmit={handleSubmit}
+              noValidate
+            >
               <label className="forgot-field">
                 <span>شماره موبایل</span>
-                <div className="forgot-input-wrapper">
+
+                <div
+                  className={`forgot-input-wrapper ${
+                    error ? "has-error" : ""
+                  }`}
+                >
                   <FiPhone />
+
                   <input
                     type="tel"
                     name="phone"
                     placeholder="09123456789"
-                    pattern="09[0-9]{9}"
                     maxLength={11}
                     inputMode="numeric"
-                    required
+                    value={phone}
+                    onChange={(e) => handlePhoneChange(e.target.value)}
+                    aria-invalid={!!error}
                     dir="ltr"
                   />
                 </div>
+
+                {error && (
+                  <p className="forgot-error">{error}</p>
+                )}
               </label>
 
               <Button
