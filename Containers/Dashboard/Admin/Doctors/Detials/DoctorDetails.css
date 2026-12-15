@@ -1,0 +1,25 @@
+
+.admin-doctor-details {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-bottom: 30px;
+}
+
+.admin-doctor-details-not-found {
+  padding: 60px 20px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+}
+
+.admin-doctor-details-not-found h2 {
+  color: #172554;
+  font-size: 18px;
+}
+
+.admin-doctor-details-not-found p {
+  color: #64748b;
+  font-size: 13px;
+}

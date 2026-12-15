@@ -1,0 +1,64 @@
+
+.admin-doctor-info-section {
+  margin-bottom: 24px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+}
+
+.admin-doctor-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 30px;
+}
+
+.admin-doctor-info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.admin-doctor-info-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f6fd;
+  color: #1677d2;
+  border-radius: 11px;
+  font-size: 17px;
+}
+
+.admin-doctor-info-item > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.admin-doctor-info-item span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.admin-doctor-info-item strong {
+  color: #172554;
+  font-size: 13px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .admin-doctor-info-section {
+    padding: 17px;
+  }
+
+  .admin-doctor-info-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

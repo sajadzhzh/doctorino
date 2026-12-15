@@ -1,0 +1,92 @@
+
+.admin-doctor-overview {
+  margin-bottom: 24px;
+}
+
+.admin-doctor-section-title {
+  margin: 0 0 16px;
+  color: #172554;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.admin-doctor-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.admin-doctor-overview-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.admin-doctor-overview-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 20px;
+}
+
+.admin-doctor-overview-card > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.admin-doctor-overview-card span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.admin-doctor-overview-card strong {
+  color: #172554;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.admin-doctor-overview-card.orange .admin-doctor-overview-icon {
+  background: #fff4e5;
+  color: #d97706;
+}
+
+.admin-doctor-overview-card.purple .admin-doctor-overview-icon {
+  background: #f3e8ff;
+  color: #9333ea;
+}
+
+.admin-doctor-overview-card.blue .admin-doctor-overview-icon {
+  background: #eaf3ff;
+  color: #1677d2;
+}
+
+.admin-doctor-overview-card.green .admin-doctor-overview-icon {
+  background: #e8f8ef;
+  color: #16a36a;
+}
+
+.admin-doctor-overview-card.red .admin-doctor-overview-icon {
+  background: #fff0f0;
+  color: #e5484d;
+}
+
+@media (max-width: 900px) {
+  .admin-doctor-overview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-doctor-overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
