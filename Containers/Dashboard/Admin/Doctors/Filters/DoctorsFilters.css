@@ -1,0 +1,92 @@
+
+.admin-doctors-filters {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.admin-doctors-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 14px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+}
+
+.admin-doctors-search > svg {
+  color: #94a3b8;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+
+.admin-doctors-search input {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #172554;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.admin-doctors-search input::placeholder {
+  color: #94a3b8;
+}
+
+.admin-doctors-search button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.admin-doctors-filter-selects {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-doctors-filter-selects select {
+  min-width: 145px;
+  height: 46px;
+  padding: 0 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+  background: #fff;
+  color: #475569;
+  font-family: inherit;
+  font-size: 12px;
+  outline: none;
+  cursor: pointer;
+}
+
+.admin-doctors-filter-selects select:focus,
+.admin-doctors-search:focus-within {
+  border-color: #1677d2;
+}
+
+@media (max-width: 800px) {
+  .admin-doctors-filters {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-doctors-filter-selects select {
+    flex: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-doctors-filter-selects {
+    flex-direction: column;
+  }
+}

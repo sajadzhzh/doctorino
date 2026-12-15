@@ -1,0 +1,16 @@
+
+.admin-doctors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.admin-doctors-empty {
+  padding: 45px 20px;
+  text-align: center;
+  background: #fff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 14px;
+  color: #64748b;
+  font-size: 13px;
+}

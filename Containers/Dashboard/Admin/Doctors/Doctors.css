@@ -1,0 +1,13 @@
+
+.admin-doctors-page {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-bottom: 30px;
+}
+
+.admin-doctors-results {
+  margin-bottom: 13px;
+  color: #64748b;
+  font-size: 11px;
+}
