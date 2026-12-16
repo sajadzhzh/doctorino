@@ -1,9 +1,14 @@
 from fastapi import FastAPI
 
-router = FastAPI()
+app = FastAPI(
+    title="Doctorino API",
+    description="Backend API for Doctorino medical appointment platform",
+    version="1.0.0"
+)
 
-@router.get("/")
+
+@app.get("/")
 def root_page():
-    return{
-        "message" : "Doctorino root API link"
+    return {
+        "message": "Doctorino API is running!"
     }
