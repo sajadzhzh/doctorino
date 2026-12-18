@@ -1,4 +1,6 @@
 from fastapi import FastAPI
+from core.database import engine
+from sqlalchemy import text
 
 app = FastAPI(
     title="Doctorino API",
@@ -9,6 +11,20 @@ app = FastAPI(
 
 @app.get("/")
 def root_page():
+    with engine.connect() as session:
+        result = session.execute(
+        text("PRAGMA table_info(users)")
+    ).all()
+
     return {
-        "message": "Doctorino API is running!"
-    }
+    "columns": [
+        {
+            "id": row[0],
+            "name": row[1],
+            "type": row[2],
+            "notnull": row[3],
+            "primary_key": row[5],
+        }
+        for row in result
+    ]
+}
