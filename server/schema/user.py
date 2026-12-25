@@ -1,4 +1,4 @@
-from pydantic import BaseModel, model_validator, field_validator
+from pydantic import BaseModel, model_validator, field_validator, ConfigDict
 import re
 
 
@@ -50,4 +50,12 @@ class UserRegister(User):
 
         return value
 
-        
+class UserResponse(User):
+    model_config = ConfigDict(from_attributes=True)
+    
+    id: int
+    full_name: str
+    phone: str
+    email: str | None = None
+    role: str
+    status: str

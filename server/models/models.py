@@ -16,7 +16,11 @@ class User(Base):
     role: Mapped[str] = mapped_column(Enum("patient", "doctor", "admin"))
     status: Mapped[str] = mapped_column(Enum("active", "inactive"))
     created_at: Mapped[datetime.datetime] = mapped_column(DateTime, default=datetime.datetime.now)
-    updated_at: Mapped[datetime.datetime] = mapped_column(DateTime, onupdate=datetime.datetime.now)
+    updated_at: Mapped[datetime.datetime] = mapped_column(
+        DateTime,
+        default=datetime.datetime.now,
+        onupdate=datetime.datetime.now
+    )
 
     def __repr__(self):
         return f"{self.role} (id={self.id!r}, fullname={self.full_name!r}, email={self.email!r}, status={self.status!r})"

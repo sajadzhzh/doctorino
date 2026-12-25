@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 from core.database import engine
 from sqlalchemy import text
+from routers.auth import router as auth_router
 
 app = FastAPI(
     title="Doctorino API",
@@ -8,6 +9,12 @@ app = FastAPI(
     version="1.0.0"
 )
 
+routers = [
+    auth_router,
+]
+
+for router in routers:
+    app.include_router(router)
 
 @app.get("/test")
 def root_page():
