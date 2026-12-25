@@ -9,7 +9,7 @@ app = FastAPI(
 )
 
 
-@app.get("/")
+@app.get("/test")
 def root_page():
     with engine.connect() as session:
         result = session.execute(
