@@ -1,5 +1,6 @@
 from dotenv import load_dotenv
 from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker
 import os
 from models.models import Base, User
 
@@ -17,4 +18,19 @@ engine = create_engine(
         "auth_token": DATABASETOKEN,
     },
 )
+
+SessionLocal = sessionmaker(
+    bind=engine,
+    autoflush=False,
+    autocommit=False
+)
+
+def get_db():
+    db = SessionLocal()
+
+    try:
+        yield db
+    finally:
+        db.close()
+
 Base.metadata.create_all(engine)
