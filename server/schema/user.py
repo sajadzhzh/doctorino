@@ -3,21 +3,8 @@ import re
 
 
 class User(BaseModel):
-    pass
-
-class UserRegister(User):
-    full_name: str
     phone: str
-    email: str | None = None
-    password: str
-    confirm_password: str
-
-    @model_validator(mode="after")
-    def validate_user_passwords(self):
-        if self.password != self.confirm_password:
-            raise ValueError("passwords does not match!")
-        return self
-
+    
     @field_validator("phone")
     @classmethod
     def validate_phone_number(cls, value):
@@ -27,6 +14,18 @@ class UserRegister(User):
             raise ValueError("phone number is invalid!")
 
         return value
+
+class UserRegister(User):
+    full_name: str
+    email: str | None = None
+    password: str
+    confirm_password: str
+
+    @model_validator(mode="after")
+    def validate_user_passwords(self):
+        if self.password != self.confirm_password:
+            raise ValueError("passwords does not match!")
+        return self
 
     @field_validator("full_name")
     @classmethod
@@ -55,7 +54,10 @@ class UserResponse(User):
     
     id: int
     full_name: str
-    phone: str
     email: str | None = None
     role: str
     status: str
+
+class UserLogin(User):
+    password: str
+    remember: bool = False
