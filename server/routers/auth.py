@@ -143,3 +143,14 @@ def authenticate_user(request: Request, db: Session = Depends(get_db)):
 
     return user
 
+@router.post("/logout")
+def user_logout(response: Response):
+    response.delete_cookie(
+        key="access_token",
+        path="/"
+    )
+
+    return {
+        "detail": "با موفقیت از حساب خارج شدید."
+    }
+
