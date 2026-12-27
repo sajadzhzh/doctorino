@@ -1,9 +1,11 @@
-from fastapi import APIRouter, Depends, status, HTTPException
+from fastapi import APIRouter, Depends, status, HTTPException, Response
 from schema.user import UserRegister, UserResponse, UserLogin
 from core.database import get_db, User
 from sqlalchemy.orm import Session
 from sqlalchemy import select
 from core.security import hash_password, verify_password
+from datetime import timedelta
+from core.security import create_access_token
 
 router = APIRouter(
     prefix= "/auth",
@@ -35,7 +37,7 @@ def register_user(data: UserRegister, db: Session = Depends(get_db)):
     return new_user
 
 @router.post("/login", status_code= status.HTTP_200_OK)
-def login_user(data: UserLogin, db: Session = Depends(get_db)):
+def login_user(data: UserLogin, response: Response, db: Session = Depends(get_db)):
     stmt = select(User).where(User.phone == data.phone)
     
     user = db.scalar(stmt)
@@ -57,4 +59,28 @@ def login_user(data: UserLogin, db: Session = Depends(get_db)):
             status_code=status.HTTP_403_FORBIDDEN,
             detail="دسترسی شما به حساب کاربری محدود شده است. لطفاً با پشتیبانی تماس بگیرید."
         )
-    return
+
+    token = create_access_token(
+            user_id= user.id,
+            expires_delta= timedelta(days=30 if data.remember else 1)
+        )
+
+    response.set_cookie(
+        key="access_token",
+        value= token,
+        httponly=True,
+        samesite="lax",
+        secure= False,
+        path="/",
+        max_age = 30 * 24 * 60 * 60 if data.remember else None
+    )
+
+    return {
+        "detail": "خوش آمدید",
+        "user": {
+            "id": user.id,
+            "full_name": user.full_name,
+            "role": user.role,
+        }
+    }
+
