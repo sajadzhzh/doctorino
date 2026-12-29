@@ -1,10 +1,11 @@
 from fastapi import APIRouter, Depends, status, HTTPException, Response, Request
-from schema.user import UserRegister, UserResponse, UserLogin
+from schema.user import UserRegister, UserResponse, UserLogin, UserForgotPassword
 from core.database import get_db, User
 from sqlalchemy.orm import Session
 from sqlalchemy import select
-from datetime import timedelta
+from datetime import timedelta, datetime, timezone
 from core.security import create_access_token, verify_access_token, hash_password, verify_password
+from core.reset_password import reset_requests
 
 router = APIRouter(
     prefix= "/auth",
@@ -153,4 +154,28 @@ def user_logout(response: Response):
     return {
         "detail": "با موفقیت از حساب خارج شدید."
     }
+
+@router.post("/forgot-password", status_code=status.HTTP_200_OK)
+def user_forgot_password(data: UserForgotPassword, db: Session = Depends(get_db)):
+    stmt = select(User).where(
+        User.phone == data.phone
+    )
+
+    user = db.scalar(stmt)
+
+    if not user:
+        raise HTTPException(
+            status.HTTP_401_UNAUTHORIZED, 
+            detail="اگر حسابی با این شماره وجود داشته باشد، مراحل بازیابی رمز عبور انجام خواهد شد."
+        )
+
+    reset_requests.update({
+        data.phone:{
+            "requested_at": datetime.now(timezone.utc)
+        }
+    })
+
+    return{
+        "detail": "اگر حسابی با این شماره وجود داشته باشد، مراحل بازیابی رمز عبور انجام خواهد شد."
+    }    
 

@@ -61,3 +61,6 @@ class UserResponse(User):
 class UserLogin(User):
     password: str
     remember: bool = False
+
+class UserForgotPassword(User):
+    pass
