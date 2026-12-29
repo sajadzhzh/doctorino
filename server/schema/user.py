@@ -64,3 +64,24 @@ class UserLogin(User):
 
 class UserForgotPassword(User):
     pass
+
+class UserResetPassword(User):
+    new_password: str
+    confirm_password: str
+
+    @field_validator("new_password")
+    @classmethod
+    def validate_password(cls, value):
+        pattern = r"^(?=.*[a-z])(?=.*[A-Z])(?=.*[\d])(?=.*[!$#@]).{8,}$"
+        
+        if not re.fullmatch(pattern, value):
+            raise ValueError("password pattern is invalid!")
+
+        return value
+
+    @model_validator(mode="after")
+    def validate_user_passwords(self):
+        if self.new_password != self.confirm_password:
+            raise ValueError("passwords does not match!")
+        return self
+    

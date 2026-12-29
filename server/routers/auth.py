@@ -1,5 +1,5 @@
 from fastapi import APIRouter, Depends, status, HTTPException, Response, Request
-from schema.user import UserRegister, UserResponse, UserLogin, UserForgotPassword
+from schema.user import UserRegister, UserResponse, UserLogin, UserForgotPassword, UserResetPassword
 from core.database import get_db, User
 from sqlalchemy.orm import Session
 from sqlalchemy import select
@@ -179,3 +179,45 @@ def user_forgot_password(data: UserForgotPassword, db: Session = Depends(get_db)
         "detail": "اگر حسابی با این شماره وجود داشته باشد، مراحل بازیابی رمز عبور انجام خواهد شد."
     }    
 
+@router.post("/reset-password")
+def user_reset_password(data: UserResetPassword, db: Session = Depends(get_db)):
+    stmt = select(User).where(
+        User.phone == data.phone
+    )
+
+    user = db.scalar(stmt)
+
+    if not user:
+        raise HTTPException(
+            status.HTTP_401_UNAUTHORIZED, 
+            detail="کاربر پیدا نشد.لطفا مجددا وارد شوید."
+        )
+
+    reset_request = reset_requests.get(data.phone)
+
+    if not reset_request:
+        raise HTTPException(
+            status.HTTP_401_UNAUTHORIZED, 
+            detail="کاربر پیدا نشد.لطفا مجددا وارد شوید."
+        )
+
+    requested_at = reset_request["requested_at"]
+    elapsed = datetime.now(timezone.utc) - requested_at
+
+    if elapsed >= timedelta(minutes=15):
+        reset_requests.pop(data.phone, None)
+
+        raise HTTPException(
+            status.HTTP_401_UNAUTHORIZED, 
+            detail="مدت زمان مجاز تعویض رمز 15 دقیقه می باشد. لطفا مجدداً از ابتدا اقدام کنید."
+        )
+
+    user.password = hash_password(data.new_password)
+
+    db.commit()
+
+    reset_requests.pop(data.phone, None)
+
+    return{
+        "detail": "رمز عبور شما با موفقیت تغییر کرد."
+    }
