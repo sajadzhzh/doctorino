@@ -156,7 +156,7 @@ export default function DashboardSidebar({
           <span className="dashboard-nav-label">منوی اصلی</span>
 
           <ul>
-            {adminMenuItems.map((item) => {
+            {userMenuItems.map((item) => {
               const Icon = item.icon;
               const active =
                 item.href === "/dashboard"
