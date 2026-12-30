@@ -62,3 +62,16 @@ def get_current_user(request: Request, db: Session = Depends(get_db)):
         )
 
     return user
+
+def require_role(required_role: str):
+    def role_checker(current_user: User = Depends(get_current_user)):
+        if current_user.role == required_role:
+            return current_user
+
+        else:
+            raise HTTPException(
+                status.HTTP_403_FORBIDDEN,
+                detail= "شما مجاز به ثبت این درخواست نیستید."
+            )
+
+    return role_checker
